@@ -1,83 +1,70 @@
 ---
 layout: post
-title: "Gold’s Near-Term Pain and Long-Term Promise"
+title: "Lobo Tiggre: Why He Isn't Catching Gold's Falling Knives Yet — and What He Is Ready to Buy"
 date: 2026-11-29
 category: finance
-excerpt: "The recent volatility in precious metals markets has left many investors questioning whether the bull run is over or if this is merely a necessary correction. In a recent interview with *The Competent..."
-word_count: 1343
+excerpt: "\"In a liquidity event, if you're liquid, you can take advantage of it. If you're illiquid, you get taken advantage of by it.\" That Rick Rule line, quoted by Lobo Tiggre on the Competent Investor podcast, is the..."
+word_count: 1658
 video_url: "5rZeVrIjVRw"
-original_title: "Untitled"
+original_title: "Lobo Tiggre: Falling Knives | Why I'm Not Buying Gold Yet, and What I'm Ready to Buy"
+channel_name: "Competent Investor Podcast - Tom Bodrovics"
 transcription_time: 111.4s
 model: "Qwen3.8-Flash-Next"
 ---
-The recent volatility in precious metals markets has left many investors questioning whether the bull run is over or if this is merely a necessary correction. In a recent interview with *The Competent Investor*, Lobo Tra, author and publisher of *The Independent Speculator*, offered a nuanced perspective that balances immediate caution with extreme long-term optimism. While acknowledging the painful breakdown below key support levels, Tra argues that the structural drivers for gold and silver remain intact, even as near-term risks like Federal Reserve policy and tax-loss selling create a "rain of falling knives."
+"In a liquidity event, if you're liquid, you can take advantage of it. If you're illiquid, you get taken advantage of by it." Lobo Tiggre — author and publisher of *The Independent Speculator*, whom host Tom Bodrovics also interviewed as a clip teaser under that quote — repeats the Rick Rule line with obvious approval, because it describes exactly how he positioned himself this year: profits taken early, a large cash "war chest," and a willingness to wait while everyone else is underwater.
 
-## The Near-Term Outlook: Catching Falling Knives
+His appearance on the *Competent Investor* podcast lands in the middle of a brutal stretch for precious metals. Gold spiked as high as $5,600 earlier this year, and as the two recorded the episode it had broken below $3,500. Tiggre's stance is a genuine split-screen: extremely bearish on the next few weeks, extremely bullish on the next several years.
 
-Despite a bullish macro thesis extending years into the future, Tra emphasizes significant caution in the immediate term. Gold prices recently broke below the critical $4,000 support level that had held for nearly a year. For technical analysts and traders, this breach signals potential downside toward the $3,300–$3,400 range, where previous consolidation zones exist.
+## The near-term call: a rain of falling knives
 
-Tra advises against trying to "catch falling knives" during this phase of market dislocation. He references the wisdom of fellow investor Rick Rule, who advocates for taking a "big fat slug out of the middle" of a trend rather than attempting to time exact tops and bottoms. The current environment is characterized by fear, uncertainty, and technical breakdowns that suggest further downside before a sustainable bottom forms.
+Tiggre describes the current tape in blunt terms: "in the very near term, I see a rain of falling knives out there," and he sees "no reason to stick my paw out" to catch them. He is not a technical analyst, but even to his "untrained eye" the break of the $4,000 support level — which had looked solid for almost a year — left "nothing but air" down to roughly $3,300–$3,400, where a six-month consolidation "shoulder" sits. With gold already below $3,500, he thinks a bottom may be forming near that shelf.
 
-### Key Near-Term Risks
-*   **The Federal Reserve Decision:** With an imminent Fed meeting, Tra highlights the "damned if they do, damned if they don't" dilemma. Higher-than-expected PCE inflation data has already rattled markets. If the Fed hikes rates aggressively to combat inflation, it pressures gold; if they fail to act credibly, it may undermine the dollar but create market chaos. Tra prefers to wait for clarity rather than risk capital ahead of this catalyst.
-*   **Tax-Loss Harvesting:** As year-end approaches, investors who chased metals in January are now facing losses and selling to offset gains elsewhere. This seasonal pressure exacerbates the sell-off in mining stocks and commodities alike.
+He cites Rick Rule again for the posture: "I don't time the tops or the bottoms. I take a big fat slug out of the middle." He wants the knives to clatter to the floor before reaching.
 
-## Divergence in Commodity Sectors: Uranium vs. Gold
+Two named catalysts make him refuse to risk capital right now:
 
-A critical insight from Tra’s analysis is the divergence between different commodity sectors. While gold, silver, and copper stocks have sold off alongside their spot prices, uranium presents a unique anomaly.
+* **The Fed.** A decision is coming in about two weeks (Bodrovics puts the odds of another hike around 90%), and core PCE — the Fed's own preferred gauge — printed above expectations, running near 3.8%, roughly double the target, and "a straight line up" on the year chart. Markets reacted like a "stung bull": the Dow sold off hard that morning and gold fell another $100 an ounce. Tiggre's summary is "damned if they do, damned if they don't," so he waits to see the action and the reaction before placing bets.
+* **Tax-loss season.** Investors who chased metals into the January peak are "in a world of hurt" and selling to harvest losses, pressure he sees across mining stocks and commodities alike.
 
-**Uranium's Fundamental Strength:**
-*   **Spot Price Resilience:** Unlike other metals, uranium spot prices have muddled sideways or slightly increased since January. More importantly, the long-term contract price—the metric that matters for miners—is at nominal all-time highs and has been ratcheting up throughout the year.
-*   **Stock Disconnect:** Despite strong fundamentals, uranium stocks have sold off sharply, likely due to broader market sentiment and tax-loss selling rather than fundamental weakness. Tra views this as a potential buying opportunity, noting that uranium is recession-resistant and was in a bull market long before the AI narrative emerged.
+## Uranium is the anomaly, not the casualty
 
-**Copper and the AI Narrative:**
-Copper has been closely tied to the "AI trade" as a pick-and-shovel play for data centers. However, Tra cautions that while AI is a tailwind, it is not the fundamental driver. Demographic trends and structural supply constraints (highlighted by analysts like Wood Mackenzie) dictate long-term copper demand regardless of AI hype. The recent correlation with tech stocks has made copper vulnerable to tech sector corrections, but its intrinsic value remains supported by physical scarcity.
+Tiggre's most concrete opportunity call is uranium. The divergence he flags is stark: gold fell, gold stocks fell; silver fell, silver stocks fell; copper fell, copper stocks fell. Uranium did not. Its spot price has "at worst muddled sideways since January," and the number that actually matters to miners — the long-term contract price consumers and producers agree to — has been ratcheting higher all year with no pullback, at a nominal all-time high. Yet uranium equities sold off *first* and hardest, a price/value divergence he calls the most persistent he has seen in his career (his shorthand: the "Doug Caseyism" that when price and value diverge, value wins).
 
-## Portfolio Strategy: The Barbell Approach
+He adds that uranium tends to be recession-resistant and was already in a bull market before ChatGPT existed, so the AI narrative is a tailwind, not the thesis. It would take a "Chernobyl-scale event" to derail it. His sequencing is disciplined, though: he thinks uranium could rebound before year end, but on the high-risk junior end of his portfolio he wants to see a market bottom actually carve out first.
 
-Tra employs a version of Nassim Taleb’s "barbell strategy" to balance risk and reward in his portfolio. This approach avoids the "middle ground," which often underperforms in volatile markets.
+Copper is different. It has traded as an AI "picks and shovels" play, and Tiggre grants that the AI story helped, but the durable driver is structural supply constraints that industry forecasters — "your Wood McKenzies," the biggest houses — already project, plus permitting standoffs like a major U.S. mine stuck unresolved for nearly 30 years. The AI correlation is also what makes copper vulnerable if the tech complex deflates.
 
-### 1. The Safe End: Blue-Chip Majors
-The larger portion of Tra's capital is allocated to established, blue-chip mining companies. These firms have survived decades or even centuries of market cycles. Buying these majors at cyclical lows offers a high probability of return, even if the percentage gains are not explosive. They provide stability and act as an anchor during turbulent times.
+## Portfolio mechanics: a personal barbell
 
-### 2. The High-Risk End: Pre-Production Juniors
-The smaller portion is allocated to higher-risk, higher-reward junior miners, specifically those in the "pre-production sweet spot." Tra avoids speculative penny stocks with no track record, preferring companies where success is already visible but not yet fully priced in.
+Tiggre runs "my own version of Nassim Taleb's barbell strategy," and deliberately lives at the two ends:
 
-### 3. Avoiding Mid-Tiers
-Tra generally avoids mid-tier miners unless they possess a single, massive asset that makes them takeover targets for larger producers. Diversified mid-tiers often lack the explosive upside of juniors and the safety of majors.
+1. **The anchor: blue-chip majors.** A handful of the best houses in the business, some around for a century, some for decades. They will not be 10-baggers, but he calls it "as safe a bet as you can make in the commodities space" — highly probable upside without needing a hockey stick. His counterfactual: buying those blue chips at the 2015 bottom would have been a generational foundation for wealth.
+2. **The hockey sticks: pre-production juniors.** Smaller bets, concentrated in the "pre-production sweet spot" where success is already in progress but not yet priced. He is explicitly not hunting 100-baggers: nobody can predict which one hits, and "unless you're super risky and you put your entire life savings on some penny stock that just happened to get lucky, that's not a business plan." A large, more certain bet beats a lucky 10-bagger on size of return.
+3. **The middle: mostly avoided.** Diversified mid-tiers underperform both ends. The one exception is a mid-tier with obvious takeover potential — a middling company holding one genuinely "crown jewel" asset that a larger producer would want.
 
-## Debunking Common Misconceptions About Gold
+He also flags the tactical case for patience: tax-loss season may print "stupid cheap prices" on the blue-chip end of the barbell in the weeks ahead, and at that point he does not care what the technical charts say about how low gold can go.
 
-A significant portion of the discussion focused on correcting prevailing narratives about gold's relationship with interest rates and the dollar.
+## The misconceptions he spends the most time on
 
-### The "Strong Dollar" Fallacy
-Many investors believe a strong US dollar is inherently bad for gold because gold is priced in dollars. Tra argues this is looking at the "wrong trousers." A strong dollar on forex markets often reflects weakness in other currencies, not increased purchasing power for the average consumer. The intrinsic value of gold—its historical role as money and store of value—is independent of forex fluctuations.
+**"Gold is not an inflation hedge."** Tiggre's answer: "That's wrong. It's just wrong." Gold tends to *lead*. He reads this year's spike toward $5,600 as gold front-running trouble — not because gold knew anything about Jensen Huang, but because three U.S. carrier groups were moving to the Middle East. His template is 2020: gold went "screaming up" and stayed in that neighborhood about two years before inflation reached 9%. If that repeats, gold is signaling that inflation is going higher.
 
-### Rate Hikes and Gold
-Contrary to the popular belief that rising interest rates always hurt gold, history shows complex relationships.
-*   **2004–2005:** Gold and the Fed Funds Rate rose together for a substantial period.
-*   **Fear vs. Reality:** Often, the *fear* of rate hikes hurts gold more than the actual hike. Once the market accepts that rates are rising to combat inflation, gold may rise as investors seek an inflation hedge. Tra suggests that if the Fed signals serious commitment to fighting inflation, it could paradoxically help put a bottom in for gold by validating the need for safe-haven assets.
+**"A strong dollar is bad for gold."** He calls this the "wrong trousers" error. Charted since 1971, when Nixon severed the dollar's last link to gold, gold's purchasing power versus CPI forms a giant letter X against the dollar — and even 1980 and 2011 are bumps on that curve. A strong dollar on forex screens mostly measures the weakness of someone else's currency, not the purchasing power available to an ordinary consumer.
 
-### Gold as an Inflation Hedge
-Tra rejects the view that gold is merely a commodity like copper. He points to gold’s performance leading up to the 2020–2021 inflation spike, where gold surged before CPI data confirmed rising prices. This suggests gold acts as a leading indicator of monetary debasement and geopolitical risk.
+**"Rate hikes are always bad for gold."** Hikes can hurt gold *in anticipation* — gold got whacked because the Fed was going to raise — but the 2004–2005 period was "almost like a mirror chart," with gold and the Fed funds rate rising together for a substantial stretch. He is also emphatic that he has *not* been arguing all year that this is 1980 or 2011 all over again; he has simply been charting the three peaks side by side. If this were one of those peaks, a full retracement would take gold below $2,000 — a deeper drawdown than either 1980 or 2011 — which he calls very unlikely. Even the "subsequent lows" pattern of those cycles, below $3,000, is possible but unlikely; he thinks it would be "irresponsible and dangerous" to promise readers it cannot happen. What makes him think the downside is shallower this time is central-bank buying, which he calls a genuine paradigm shift, and a financial establishment that has finally accepted the debasement trade.
 
-## Historical Context: Are We at a Top?
+## What he changed his mind about
 
-Investors often compare current price action to the peaks of 1980 and 2011. In those years, drawdowns reached over 50% from peak levels.
-*   **Current Drawdown:** If gold mirrors those historical patterns, prices could drop significantly lower than current levels.
-*   **Structural Differences:** However, Tra argues that "this time is different" due to a paradigm shift in central bank buying. Central banks are accumulating gold at record rates, creating a persistent demand floor that did not exist in 1980 or 2011. Additionally, the broader financial community has finally acknowledged the debasement trade, making it harder for institutions to ignore gold's role in portfolios.
+Prompted to name an opinion that may have cost him credibility, Tiggre picked platinum-group metals. He was deeply skeptical of platinum and palladium as anything but industrial metals, noting that palladium soared on catalytic-converter demand rather than monetary status, and that the standard bull case for platinum — rarer than gold, sourced from South Africa and Russia, supply could vanish overnight — "made sense" but were wrong for well over a decade — by his count closer to fifteen years, and at any rate ten plus. Yet this cycle, with gold reaching real (CPI-adjusted) all-time highs, the platinum group followed, reacting intraday to the same news that moved gold and silver. Not as much — but they followed.
 
-While a drop below $3,000 is possible, Tra believes it is unlikely due to this structural support. He suggests that the market may be closer to a bottom than many fear, particularly if technical indicators like RSI and stochastic oscillators remain oversold.
+## Discipline, not prediction
 
-## Discipline Over Prediction
+Tiggre's credibility in the drawdown rests on a rule, not a forecast. His "upside maximizer strategy" had a portfolio-wide trigger: if one holding fired the sell signal, that was a company-specific problem, but if everything fired at once, the market itself was saying something. That happened this year, and he sold every gold and silver stock he owned — not at the top, but after the trigger, adding the dead-cat bounce. He was, by his own admission, wrong about the $4,000 level holding; that was his base case. The discipline is what left him and his readers cashed up going into what may be the best tax-loss buying season in a decade.
 
-Tra’s success in navigating the recent volatility stems not from predicting the exact top, but from disciplined execution of his "upside maximizer strategy." When multiple holdings triggered sell signals simultaneously across his portfolio, he interpreted this as a market-wide signal rather than company-specific news. He sold into strength (and subsequently the dead cat bounce) to preserve capital, allowing him to be liquid and ready for opportunities when prices corrected.
+He is aware of how this makes him unpopular: the cheerleaders who called a bottom all year got the love, while he was "the big bad wolf that said watch out below" — and every one of them, he notes, was wrong, with new year-to-date lows in place as they spoke. "You can lead a horse to water, but you can't make them drink."
 
-This discipline allowed him to enter the current tax-loss season with a "war chest" of cash, positioning himself to buy undervalued assets—particularly in uranium and potentially gold/silver—if overreactions occur.
-
-## Conclusion
-
-The market environment presents a dichotomy: near-term peril driven by macroeconomic uncertainty and technical breakdowns, versus long-term promise driven by monetary debasement and structural supply constraints. For investors, the key takeaway is to avoid emotional reactions to price swings. Whether through barbell strategies or strict exit rules, having a disciplined method allows investors to withstand volatility and capitalize on the inevitable dislocations that occur when fear overrides fundamentals. As Tra concludes, while he remains bullish on anything governments cannot print, patience and timing are essential to catching the bottom without getting cut by falling knives.
+The through-line is that he is not a bear: the money printing has not stopped, central banks have not stopped buying, and he remains bullish on "anything governments can't print." He just refuses to be the one reaching into a falling knife, especially two weeks before a Fed decision. His advice to investors is to pick a method, take the signals literally, and keep enough liquidity that a dislocation becomes an opportunity rather than a wound.
 
 ---
 *Article generated using Qwen3.8-Flash-Next (asrock backend)*
+
+**Source:** [Lobo Tiggre: Falling Knives | Why I'm Not Buying Gold Yet, and What I'm Ready to Buy](https://youtu.be/5rZeVrIjVRw) — Competent Investor Podcast, Tom Bodrovics (2026-11-28). Clip teaser post: [@competentinv](https://x.com/competentinv/status/2126725254009561358).
