@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "# Sold Bitcoin at the Top: Florian Grummes Calls Gold Bottom"
+title: "He Sold Bitcoin at the Top: Florian Grummes Calls Gold Bottom"
 date: 2026-12-07
 category: finance
-excerpt: "Florian Grummes, managing director of Midas Touch Consulting, joined Michelle McCory on *The Real Story* for a second time — and his track record from the first appearance was remarkably accurate. Wit..."
-word_count: 2176
+excerpt: "Florian Grummes sold his Bitcoin at the 2025 top and called the gold bottom at $3,426 — on silver's 'mother of all cup and handle', the coming 'big print', and why mining stocks are his next big opportunity."
+word_count: 2168
 video_url: "raNVmFuVeU4"
 original_title: "He Sold All His Bitcoin at the 2025 Top, Called the Gold Sell-Off. What's Next? | Florian Grummes"
 channel_name: "Miles Franklin Media"
@@ -13,13 +13,13 @@ model: "qwen4-35b-a3b-w4a16"
 ---
 ## A Former Bitcoin Bull's Second Shot at Accurate Market Calls
 
-Florian Grummes, managing director of Midas Touch Consulting, joined Michelle McCory on *The Real Story* for a second time — and his track record from the first appearance was remarkably accurate. With gold trading near $4,000 in July, he predicted a summer recovery toward $4,500 followed by a correction down to around $3,500. That is almost exactly what happened. He also correctly anticipated a summer rally in silver followed by another sell-off, warned about rising oil prices, and flagged the threat to Bitcoin from quantum computing just before Bitcoin fell to around $51,000.
+Florian Grummes, managing director of Midas Touch Consulting, joined host Michelle Makori on *The Real Story* for a second time — and his track record from the first appearance was remarkably accurate. With gold trading near $4,000 in July, he predicted a summer recovery toward $4,500 followed by a correction down to around $3,500. That is almost exactly what happened. He also correctly anticipated a summer rally in silver followed by another sell-off, warned about rising oil prices, and flagged the threat to Bitcoin from quantum computing just before Bitcoin fell to around $51,000.
 
 Now Grummes is making his most consequential call yet: he believes the bottom is in for gold and silver, and he currently owns zero Bitcoin.
 
 ## Gold: The Bottom Is In at $3,426
 
-Grummes is calling the bottom in gold — a bottom he says he identified roughly 10 to 12 days ago when spot gold hit $3,426. Since then, gold has already recovered approximately $300, and he expects a strong bounce into spring 2027.
+Grummes is calling the bottom in gold — spot gold hit $3,426 about two weeks ago, and he says he called the bottom roughly 10 to 12 days ago. Since then, gold has already recovered approximately $300, and he expects a strong bounce into spring 2027.
 
 His key price targets:
 
@@ -29,7 +29,7 @@ His key price targets:
 
 He is not yet 100% certain this is the absolute low of the correction that began in late January when gold peaked at $5,600, but he believes the probability is high. The correction saw gold fall 35% from its all-time high, silver drop 65%, and platinum decline 55% — a dramatic sell-off that, in Grummes's view, represents a wonderful entry point for long-term investors.
 
-Technically, gold has been correcting within a falling wedge on the weekly chart — a formation that is bullish in nature but bearish while it plays out. Gold broke below that wedge in late November, which Grummes now characterizes as a false break or bear trap. The weekly stochastic is turning up from oversold territory, suggesting at least a multi-week recovery ahead.
+Technically, gold has been correcting within a falling wedge on the weekly chart — a formation that is bullish in nature but bearish while it plays out. Gold broke below that wedge in November, which Grummes now characterizes as a false break or bear trap. The weekly stochastic is turning up from oversold territory, suggesting at least a multi-week recovery ahead.
 
 ## The Fed Factor: Rate Hikes Likely Paused
 
@@ -66,11 +66,11 @@ Drawing on Elliott Wave theory, Grummes identifies the current phase as potentia
 
 Two waves up have already played out. If this is indeed the fifth wave, it could take gold to $5,000, $10,000, or even $15,000 within a few years. Grummes is not a strict wave counter — he acknowledges that ten Elliott Wave analysts in one room would produce twenty different wave counts — but he finds the general principles useful.
 
-The catalyst for this super-cycle, in his view, is an inevitable "big print" — massive money printing by the Federal Reserve. US debt has exploded from $16 trillion when Trump first took office to $40 trillion today. There is no way out, and at some point — possibly within the next one to two years — the Fed will need to print trillions to keep the financial system from imploding.
+The catalyst for this super-cycle, in his view, is an inevitable "big print" — massive money printing by the Federal Reserve. US debt has exploded from $16 trillion when Trump first took office to $40 trillion today. There is no way out, and at some point — possibly within the next two years — the Fed will need to print trillions to keep the financial system from imploding.
 
 Each rescue has been bigger than the last. The last major print came during the 2020 pandemic lockdowns. The next one will be larger still, and that will put gold on a path toward $10,000 and beyond. As Grummes put it: "That will make clear to the rest of the world that America has lost its supremacy and that the dollar is not worth the paper it's written on anymore."
 
-Even without the big print, Grummes believes central banks worldwide will continue buying gold and diversifying reserves into precious metals. Chinese retail investors are already "buying gold like crazy" — with crowds storming stores in Shenzhen whenever prices dip. This demand alone could be sufficient to push gold back toward $5,000 within two years.
+Even without the big print, Grummes believes central banks worldwide will continue buying gold and diversifying reserves into precious metals. Chinese retail investors are already "buying gold like crazy" — with crowds storming stores in Shenzhen during recent sharp dips. This demand alone could be sufficient to push gold back toward $5,000 within two years.
 
 ## Mining Stocks: The Next Big Opportunity
 
@@ -82,9 +82,9 @@ Major gold producers are still generating healthy margins at gold prices of $3,7
 
 His top picks:
 
-- **First Mining Gold (Canada):** A developer with the Spring Pole project containing over 5 million ounces in a safe jurisdiction. The company has made massive progress on permitting over 15 years and is approaching the finishing line.
+- **First Mining Gold (Canada):** A developer with the Springpole project containing over 5 million ounces in a safe jurisdiction. The company has made massive progress on permitting over 15 years and is approaching the finishing line.
 - **Silver Tiger Metals (Mexico):** Fully financed after completing two B-deals during the year. Building an open-pit silver mine and will become a new producer within 12 months — a rarity in a market with very few new silver producers coming online.
-- **Power Metallic Mines (Canada):** A polymetallic story with copper, palladium, and platinum exposure. The stock has been sold down hard and is testing former resistance turned support on a very oversold weekly chart.
+- **Power Metallic Mines:** A polymetallic story with copper, palladium, and platinum exposure. The stock has been sold down hard and is testing former resistance turned support on a very oversold weekly chart.
 
 ## The AI Bubble and S&P 500 Outlook
 
@@ -101,10 +101,10 @@ Perhaps the most striking revelation in the interview: Grummes currently owns **
 His reasons for leaving were multifaceted:
 
 - **Irrational exuberance** at the peak
-- **Disillusionment with the culture** — he was uncomfortable with Bitcoin maxis supporting Trump and seeking acceptance into the traditional financial system, which he saw as the antithesis of Bitcoin's original purpose
+- **Disillusionment with the culture** — he was uncomfortable with Bitcoin maxis supporting Trump and trying to "bribe their way into the US financial system," which he saw as the exact contrary of Bitcoin's original purpose
 - **The ETF effect** — Bitcoin became co-opted by Wall Street, with centralized custody replacing the peer-to-peer ethos
 - **Security concerns** — including hacked Ledger devices being sold as new, and the growing threat of quantum computing
-- **Michael Saylor's leveraged approach** to Bitcoin treasury strategies
+- **Michael Saylor's leveraged approach** to Bitcoin
 
 Bitcoin has since fallen to around $51,000, and Grummes notes a troubling divergence: while stocks, metals, and commodities have all recovered over the past two weeks, Bitcoin is the only major asset making new lows. The asset that was supposed to be uncorrelated is behaving worse than everything else.
 
