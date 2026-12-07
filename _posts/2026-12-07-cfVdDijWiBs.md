@@ -3,93 +3,81 @@ layout: post
 title: "Is The Fed About To Make Worst Mistake In History? | Jeff Snider"
 date: 2026-12-07
 category: Finance
-excerpt: "Jeff Snider, host of Eurodollar University, joined the show to deliver a stark assessment of the macroeconomic landscape as we head into 2027. His central argument: the Federal Reserve is not data-dep..."
-word_count: 1800
+excerpt: "**Jeff Snider on the energy shock, a deteriorating labor market, and why the Fed may be about to make a historic policy error**"
+word_count: 1778
 video_url: "cfVdDijWiBs"
 original_title: "Is The Fed About To Make Worst Mistake In History? | Jeff Snider"
 channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-## A Conversation with Jeff Snider on the Energy Shock, Labor Market Cracks, and the Path to Rate Cuts
+**Jeff Snider on the energy shock, a deteriorating labor market, and why the Fed may be about to make a historic policy error**
 
-Jeff Snider, host of Eurodollar University, joined the show to deliver a stark assessment of the macroeconomic landscape as we head into 2027. His central argument: the Federal Reserve is not data-dependent — it is reputation-dependent — and it may be about to repeat one of the most consequential policy mistakes in modern central banking history.
+Jeff Snider, host of *Eurodollar University*, joins to dissect a macroeconomic landscape that looks increasingly precarious: a labor market that is quietly cracking, commodity markets flashing recession signals, and a Federal Reserve that appears determined to hike rates despite mounting evidence the economy is weakening. His warning is blunt — the Fed is chasing an "oil price ghost" the same way the ECB's Jean-Claude Trichet did in 2008, and history suggests the consequences could be severe.
 
-## The November Payrolls Report: Weakness Beneath the Surface
+## The Labor Market Is Weakening Beneath the Surface
 
-The November nonfarm payrolls report, released on December 4th, came in as a seasonally adjusted decline of 6,000 jobs — well below the 86,000 increase that had been projected. This followed a revised-downward October figure and near-zero job growth in September, painting a picture of a labor market swinging wildly between months rather than showing genuine resilience.
+The November nonfarm payrolls report delivered a seasonally adjusted decline of 6,000 jobs, far below expectations. That follows a pattern of volatility: September was revised down to near zero, October showed 140,000 jobs added (after a downgrade of 20,000), and November came in negative. Add a negative print in July, and the picture is one of a labor market lurching between weak months without showing genuine strength.
 
-On the surface, the unemployment rate actually fell to 4.0%, which could be misread as a sign of equilibrium. Snider was emphatic that this reading is deeply misleading. The unemployment rate declined because the labor force shrank by over 100,000 people in November — workers gave up looking and dropped out entirely. This is the participation problem that has distorted labor market readings since 2008. The household survey, which captures these dynamics differently from the establishment survey, shows significantly more job losses than the payroll numbers suggest.
+On the surface, the unemployment rate fell to 4.0%, which some might interpret as equilibrium. But Snider argues this is "the unemployment rate falling for the wrong reason." The labor force participation rate plunged earlier in the year, and in November alone, the labor force shrank by over 100,000 people. Workers are dropping out — giving up on finding employment — which mechanically lowers the unemployment rate without reflecting any improvement in job availability.
 
-Nominal wage growth tells a similar story of softening. Average hourly earnings rose just 0.2% in the latest report, and year-over-year nominal earnings decelerated to around 3% — nowhere near enough to keep pace with rising prices, especially in the energy sector. Real incomes are declining.
+This is a participation problem that has persisted since 2008. The household survey, which captures these dynamics separately from the establishment payroll survey, shows far more job losses than the official payroll numbers suggest. Workers who stop looking for work simply disappear from the unemployment calculation, making the labor market look healthier than it is.
 
-## Commodities Sound the Alarm: A Growth Scare in Progress
+Meanwhile, real incomes are declining. Average hourly earnings rose only about 0.2% in nominal terms, and year-over-year nominal wage growth decelerated to around 3% — nowhere near enough to keep pace with rising prices, especially in energy. The result is a working class squeezed between stagnant wages and soaring costs, forced to look to financial markets for any chance of staying afloat.
 
-One of Snider's most compelling arguments centers not on equities or government bonds, but on the broad commodity complex. Since early October, commodity prices have rolled over and been aggressively liquidated. This was not confined to AI-linked materials like copper or silver. Aluminum, iron, and steel — the basic industrial metals — were all hammered.
+## The AI Bubble and the Stock Market
 
-"This really adds up to something that looks like a growth scare," Snider said. Historically, an energy shock hitting a fragile economy tends to end in recession or near-recession. The energy shock that began in late February with the Iran conflict has been taking demand from somewhere, and the economy was not in great shape to absorb it in the first place.
+Snider acknowledges the premise driving retail investors: since 2020, those whose only asset is their labor have been impoverished as prices soared ahead of incomes. Access to financial markets has become the only viable path to maintaining purchasing power. But he urges caution.
 
-Snider pushed back hard against the mainstream "resilience narrative" fed by the Federal Reserve and other institutions. The argument that the economy survived the initial energy shock and therefore must be fundamentally strong is, in his view, a false binary. "It takes time for these things to work through," he noted. "It's sort of like gravity. Gravity always wins."
+The AI bubble, he says, follows a familiar pattern of disruptive technology cycles — everyone rushes in because no one can see who will win, prices go "absolutely insane," and then a correction arrives before the actual adoption cycle begins. He notes that beyond stock market selling, the broader commodity complex has been rolling over hard. Copper, silver, aluminum, iron, and steel have all been liquidated. This isn't just an AI story; it's a macroeconomic warning signal.
+
+On Warren Buffett's advice that the best hedge against inflation is investing in yourself, Snider offers a more nuanced take. AI will eliminate hours rather than entire jobs, much as computers transformed accounting without eradicating the profession. The workers who thrive will be those who incorporate AI into their skill sets — the best doctor who knows how to use AI, the best accountant who leverages it as a tool. But the short-term pain is real, and Buffett's long-run optimism doesn't address the daily pressures of grocery bills and gas prices.
 
 ## The Disinflation We Don't Want
 
-Treasury market data tells a revealing story. Inflation break-even rates — the market's expectation of future consumer price inflation — have dropped to two-year lows even as oil prices remain elevated around $82-83 per barrel. The market is not pricing accelerating inflation. It is pricing something else entirely: weakening demand.
+Markets are signaling disinflation. Treasury inflation-protected securities (TIPS) break-even rates have dropped to two-year lows — the 5-year break-even rate hit its lowest level since 2024 — even as oil prices remain elevated at $82-83 per barrel. The market is pricing in disinflation *beyond* what energy normalization alone would produce.
 
-This distinction matters enormously. The disinflation the economy would ideally experience is supply-driven — the Iran conflict resolves, geopolitical premiums in oil normalize, inventory concerns in gasoline and diesel ease, and energy prices fall for good reasons. That would allow the economy to breathe.
+This is precisely the problem. The kind of disinflation people want is supply-side: the Iran conflict resolves, geopolitical premiums in oil collapse, energy prices fall for legitimate supply reasons, and the economy stabilizes. What the break-even rates are actually pricing is demand destruction — weakening consumer demand that forces prices down because nobody can afford to pay them.
 
-What the break-even rates are actually signaling is disinflation driven by demand destruction. If commodities are spooked by a growth scare, and that growth scare materializes, consumer price rates will decelerate because demand is weakening across the board — not because supply is improving. "This is the disinflation we don't want to see," Snider said plainly.
+Higher diesel and energy costs will eventually trickle through to consumer goods, but Snider notes that trickle-down isn't materializing either. Consumers will pay for necessities — groceries, gasoline — but will cut discretionary spending. Amazon subscriptions, streaming services, and non-essential purchases get sacrificed. The net effect on core inflation will be muted, not because the economy is healthy, but because demand is collapsing at the margins.
 
-## The Fed Is Not Data-Dependent — It's Reputation-Dependent
+## The Fed Is Not Data Dependent — It's Reputation Dependent
 
-Despite claims to the contrary, Snider expects the Fed to hike rates next week regardless of the weak payroll data. The reasoning is not economic but institutional. Fed officials do not trust market signals — including the break-even rates that clearly point away from accelerating inflation. They trust their own models, and those models cannot provide confident answers about where consumer prices are headed.
+Perhaps Snider's sharpest critique is directed at the Federal Reserve itself. The Fed claims to be "data dependent," but Snider fully expects them to hike rates next week regardless of the weak payroll report. The reason? The Fed is not data dependent — it is *reputation dependent*.
 
-So they are hiking "out of an abundance of caution" — really, out of fear of being criticized the way they were in 2021 and 2022 when they misread inflation. Jay Powell's reputation is at stake, and the institution is protecting itself, not the economy.
+The Fed's own models, much like the TIPS market, suggest consumer prices are unlikely to accelerate. But the Fed doesn't trust the marketplace. They don't look at break-even rates — they set them aside. And because their models can't provide absolute certainty about where inflation is heading, they're hiking "out of an abundance of caution" to cover their own reputations. They're worried about Jay Powell being criticized again the way he was in 2022 and 2023 for missing inflation.
 
-Snider drew a direct parallel to the European Central Bank's decision-making in 2008 and 2011. The ECB, under Jean-Claude Trichet, hiked rates into the Lehman Brothers collapse in 2008 — chasing an oil price ghost while the economy was deteriorating. They did it again in 2011 during the European sovereign debt crisis. Trichet was quietly replaced, and Mario Draghi immediately reversed the hikes.
+This mirrors the ECB's behavior in 2008, when the European Central Bank hiked rates in July — right before the Lehman collapse — because it chose to focus on energy-price-driven inflation rather than a weakening economy. The market told them to worry about the labor market and ignore the energy shock, because the supply disruption would cure itself. The ECB didn't listen. Snider calls this pattern "Trichet Risk," after ECB President Jean-Claude Trichet, who made the same mistake twice — in 2008 and again in 2011 during the European sovereign debt crisis — before being quietly replaced by Mario Draghi, who immediately reversed those hikes.
 
-Snider has been calling this the "Trichet risk" from the beginning, and he believes the Fed is following the same playbook: narrowly construing inflation as an energy-sector phenomenon, ignoring the broader demand weakness, and hiking rates to cover their institutional reputations. "They're chasing basically an oil price ghost the same way Jean-Claude Trichet did," he said.
+The Fed has an institutional bias toward inflation. Its dual mandate forces it to weigh consumer prices against unemployment, and historically it has prioritized the former. In 2008, the Fed was discussing rate hikes in the middle of the year even as the economy was deteriorating, because oil prices looked inflationary. The same trap is being set again.
 
-The Fed's institutional bias toward inflation means that even when markets are screaming about economic weakness, the central bank will prioritize the consumer price mandate. This is the same dynamic that played out in the summer of 2008, when the Fed discussed rate hikes even as the labor market was deteriorating, choosing to focus on oil prices rather than the weakening economy.
+## Will the Fed Pivot? Markets Are Already Pricing It In
 
-## Markets Are Already Pricing Rate Cuts for 2027
+Snider expects the Fed to pivot at some point in 2027, and markets are already moving in that direction. Forward interest rate markets — specifically term SOFR futures — display what he calls a "frown": steeply upward sloping in the near term (pricing in a Fed hike), then flattening, then tailing off with expectations of rate cuts in the second half of next year.
 
-Despite the Fed's hawkish posture, forward interest rate markets tell a different story. Snider describes the shape of term SOFR futures as a "frown" — steeply upward sloping in the near term (pricing in additional hikes), then flattening, then tailing lower in the back end. The market expects the Fed to hike in the short run, pause, and then begin cutting rates around the second half of 2027.
+Central banks move in coordinated fashion. In 2024-2025, nearly every central bank on the planet was cutting rates simultaneously. This year, they all pivoted toward hikes because they "fell for the oil price trap." Now, leading central banks like the Bank of Korea and the Reserve Bank of Australia are already pricing the end of their hiking campaigns and potential cuts as early as mid-2027.
 
-This expectation is spreading globally. Central banks tend to move in synchronized fashion, and leading institutions like the Bank of Korea and the Reserve Bank of Australia are already being priced for the end of their hiking campaigns, with possible rate cuts as early as mid-2027. If the Fed is forced into a pivot after only one or two hikes this cycle, it would break the historical pattern of 200+ basis point hiking cycles — but Snider argues the Fed won't care about optics if conditions force their hand.
+This cycle would be historically unusual. The Fed typically hikes at least 200 basis points per cycle. A cycle with only two hikes followed by cuts would be "essentially different this time." But Snider argues the Fed doesn't follow rules — conditions dictate. If the economy tips into a full-blown recession with a spike in official unemployment, the Fed will cut rates regardless of how many hikes it did.
 
-"If the Fed encounters a full-blown NBER-style recession, they're going to cut rates no matter what," he said. "The marketplace is pricing that the probabilities of something like that are rising."
+The longer-term trajectory points back toward lower rates. Before the energy shock in March, the 2-year Treasury yield was moving toward multi-year lows. Without Fed interference, interest rates on their own had been trending downward for years — the inverted yield curve was the market's way of saying exactly that. The energy shock was a short-run deviation that doesn't change the fundamental macroeconomic trajectory.
 
-On the question of whether a Fed pivot could rescue the credit cycle, Snider was blunt: no. The credit deterioration underway is not about interest rates or refinancing costs. It is about macroeconomic risk — marginal borrowers in private credit and leveraged lending who cannot repay their debts in a weakening economy. Non-accrual rates and charge-offs will rise regardless of what the Fed does with the policy rate.
+## 2027: The Reckoning Year
 
-## The Longer-Term Trend: Back Toward Lower Rates
+Snider identifies 2027 as the year when the energy shock's consequences become fully visible. The narrative of economic resilience — built on the fact that the economy didn't immediately crash after the March energy shock — was always a story, not a fact. "Gravity always wins," he says. An energy shock hitting a fragile economy eventually leads to weakness.
 
-Zooming out, Snider sees the energy shock as a temporary deviation from a longer-term trajectory that was already pointing toward lower interest rates. Before the Iran conflict erupted in late February, the two-year Treasury yield was moving toward multi-year lows. The entire marketplace — expressed through the inverted yield curve from 2022 onward — had been signaling that rates should be heading lower.
+Two wild cards could amplify the downturn: AI and the credit cycle. The AI story is increasingly a credit story, with credit default swaps on AI-related entities and leveraged loan prices already showing stress. If a macroeconomic downturn progresses into something resembling a recession, lenders will shut down their balance sheets. There won't be appetite to lend at the prices AI participants need. A credit downturn would then blow up the AI investment thesis, crash the stock market, and eliminate the wealth effect that has been propping up consumer spending.
 
-Most central banks, including the ECB (which had reached 2%) and the Bank of England, were already much further along in their rate-cutting cycles than the Fed. The energy shock interrupted that trajectory, but Snider believes the fundamentals have not changed. Once the shock resolves — whether through normalization or through the economic damage it inflicts — central banks will likely return to the easing path they were on before.
+These aren't separate risks — they feed into each other. A modest economic downturn from the energy shock could be enough to slam shut the credit cycle, which takes down AI, which crashes equities, which destroys the wealth effect, which deepens the downturn further.
 
-"If the Fed didn't exist tomorrow, rates would on their own go down and probably go down quite a bit and stay there," Snider said.
+## Credit Risk Can't Be Solved by Rate Cuts
 
-## AI, Credit, and the Wild Cards for 2027
+When asked whether a Fed pivot could reverse the deterioration in credit markets, Snider is unequivocal: no. This isn't interest rate risk or refinancing risk — it's macroeconomic credit risk. Private credit, which expanded aggressively into the middle market segment with "garbage lending" (as private credit investor Jeff Gundlach characterized it), faces impairment as a downturn reduces the ability of marginal companies to repay loans. Non-accrual rates will rise. Charge-offs will increase. No amount of Fed rate cutting can fix that dynamic.
 
-Snider identified two interconnected wild cards that could shape the macroeconomic landscape in 2027: artificial intelligence and the credit cycle. The AI story is as much a credit story as a technology story — credit default swaps on AI-related entities are already trading, and leveraged loan markets are showing stress.
+## The Bottom Line
 
-If a macroeconomic downturn deepens into recession, it will pull the rug out from under AI investment. Lenders will shut down their balance sheets, appetite for lending will evaporate, and the AI spending boom will collapse. This would amplify the downturn, hit the stock market, destroy the wealth effect, and create a feedback loop.
+Snider's assessment is that the Fed is walking into a trap of its own making — hiking rates into a weakening economy because its models can't provide certainty about inflation, and because institutional pride won't allow it to trust the market's clear signals. The disinflation the market is pricing isn't the good kind. It's the kind that comes from demand collapse, not supply normalization. And 2027 will be the year the energy shock's true costs are revealed, potentially colliding with a credit crunch and an AI bubble deflation to produce something that could resemble — or be worse than — a recession.
 
-Even a milder economic downturn could be enough to slam shut the credit cycle, which would then take away the AI story, which would hit the stock market. "It's not like it's one or the other story," Snider emphasized. "These things all feed together."
-
-## The AI Workforce Question
-
-The conversation also touched on Warren Buffett's famous advice that the best hedge against inflation is to invest in yourself. Snider offered a more nuanced take on AI's impact on employment. Rather than eliminating jobs in aggregate, AI will eliminate hours — it is a productivity tool. The accounting industry did not disappear when computers arrived; accountants who mastered the technology prospered. Similarly, the advice should be to become the best professional who knows how to use AI, not simply the best in a traditional field.
-
-The host countered with a legitimate concern: when people work hard to develop their skills and then AI demonstrably outperforms them, confidence in the system erodes. Snider acknowledged the tension but remained optimistic that unique skill sets and human talent will retain value — just in forms that look different from today.
-
-## 2027: The Year of Reckoning
-
-Snider's overarching theme for 2027 is the resolution of the energy shock — one way or the other. The question is whether the economy proves genuinely resilient or whether the accumulated pressures from the energy shock, a weakening labor market, a stressed credit cycle, and a potentially deflating AI bubble converge into something that resembles a recession.
-
-"We're going to find out in 2027," he said. "And it's not looking all that good."
-
-The markets are increasingly pricing negative scenarios. The Fed faces an impossible task — caught between a dual mandate that pulls it in opposite directions during an energy shock — and its institutional instinct is to protect its reputation rather than respond to the data. If history is any guide, that instinct has a name: Trichet.
+The Fed, Snider reminds us, doesn't control the economy. It gets blown along by macroeconomic winds like everyone else. And right now, the winds are blowing hard.
 
 ---
 *Article generated using qwen4-35b-a3b-w4a16 (asrock backend)*
