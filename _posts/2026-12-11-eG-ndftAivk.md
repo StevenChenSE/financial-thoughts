@@ -3,7 +3,7 @@ layout: post
 title: "Rick Rule: Gold's Big Move Likely Comes in 2027, Not Now"
 date: 2026-12-11
 category: finance
-excerpt: "**Commodity markets veteran Rick Rule breaks down his near-term bearish outlook, the 1976 parallel, his gold-plus-line-of-credit strategy, and why uranium's 'alligator jaws' still offer roughly a 9% c..."
+excerpt: "**Commodity markets veteran Rick Rule breaks down his near-term bearish outlook, the 1976 parallel, his gold-plus-line-of-credit strategy, and why uranium's 'alligator jaws' still offer roughly a 9% compounded return.**"
 word_count: 2048
 video_url: "eG-ndftAivk"
 original_title: "Rick Rule on Gold: Could 2027 Look Like 1976?"
