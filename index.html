@@ -75,7 +75,19 @@ layout: default
     {% endfor %}
   </div>
 
-  {% if paginator.total_pages > 1 %}
+  {% assign total_pages = paginator.total_pages %}
+  {% assign current_page = paginator.page %}
+  {% if total_pages > 1 %}
+  {% comment %}
+    Windowed pagination: 861 posts / 20 per page = 44 pages, and the old
+    (1..total_pages) loop rendered a button per page with no flex-wrap, which
+    overflowed the row (2026-12-12). Render 1 … [c-2..c+2] … N instead, with
+    ellipses standing in for skipped ranges.
+  {% endcomment %}
+  {% assign win_start = current_page | minus: 2 %}
+  {% if win_start < 1 %}{% assign win_start = 1 %}{% endif %}
+  {% assign win_end = current_page | plus: 2 %}
+  {% if win_end > total_pages %}{% assign win_end = total_pages %}{% endif %}
   <div class="pagination">
     {% if paginator.previous_page %}
       <a href="{{ site.baseurl }}{{ paginator.previous_page_path }}" class="page-link nav-link-btn">
@@ -84,8 +96,15 @@ layout: default
       </a>
     {% endif %}
 
-    {% for page in (1..paginator.total_pages) %}
-      {% if page == paginator.page %}
+    {% if win_start > 2 %}
+      <a href="{{ site.baseurl }}/" class="page-link">1</a>
+      <span class="page-ellipsis">…</span>
+    {% elsif win_start > 1 %}
+      <a href="{{ site.baseurl }}/" class="page-link">1</a>
+    {% endif %}
+
+    {% for page in (win_start..win_end) %}
+      {% if page == current_page %}
         <span class="page-link active">{{ page }}</span>
       {% elsif page == 1 %}
         <a href="{{ site.baseurl }}/" class="page-link">{{ page }}</a>
@@ -93,6 +112,14 @@ layout: default
         <a href="{{ site.baseurl }}/page{{ page }}/" class="page-link">{{ page }}</a>
       {% endif %}
     {% endfor %}
+
+    {% assign gap_after = total_pages | minus: win_end %}
+    {% if gap_after > 1 %}
+      <span class="page-ellipsis">…</span>
+      <a href="{{ site.baseurl }}/page{{ total_pages }}/" class="page-link">{{ total_pages }}</a>
+    {% elsif gap_after == 1 %}
+      <a href="{{ site.baseurl }}/page{{ total_pages }}/" class="page-link">{{ total_pages }}</a>
+    {% endif %}
 
     {% if paginator.next_page %}
       <a href="{{ site.baseurl }}{{ paginator.next_page_path }}" class="page-link nav-link-btn">
