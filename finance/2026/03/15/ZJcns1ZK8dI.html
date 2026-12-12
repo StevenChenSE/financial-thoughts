@@ -522,9 +522,22 @@
       justify-content: center;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap; /* safety net: wrap instead of overflowing (2026-12-12) */
       margin-top: 48px;
       padding-top: 32px;
       border-top: 1px solid var(--border);
+    }
+
+    .page-ellipsis {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 40px;
+      color: var(--text-tertiary);
+      font-size: 14px;
+      letter-spacing: 2px;
+      user-select: none;
     }
 
     .page-link {
@@ -872,6 +885,9 @@
       .section-filter { flex-wrap: wrap; }
       .article-header-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
       .meta-separator { display: none; }
+      .pagination { gap: 6px; }
+      .page-link { min-width: 36px; height: 36px; padding: 0 10px; font-size: 13px; }
+      .page-ellipsis { height: 36px; }
     }
   </style>
 </head>
