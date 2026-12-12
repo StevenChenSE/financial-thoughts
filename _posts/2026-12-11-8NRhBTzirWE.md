@@ -3,7 +3,7 @@ layout: post
 title: "Ted Oakley: I'm Preparing for 2027 Like It's 2007"
 date: 2026-12-11
 category: Finance
-excerpt: "**Subtitle:** In a wide-ranging year-end conversation with Steve Financially's Kai, veteran money manager Ted Oakley of Oxbow Advisors laid out the case for defensiveness heading into 2027 — a mix of ..."
+excerpt: "**In a wide-ranging year-end conversation with Steve Financially's Kai, veteran money manager Ted Oakley of Oxbow Advisors laid out the case for defensiveness heading into 2027 — a mix of ..."
 word_count: 2460
 video_url: "8NRhBTzirWE"
 original_title: "Ted Oakley: I'm Preparing for 2027 Like It's 2007"
@@ -13,7 +13,7 @@ model: "unknown"
 ---
 ## Oxbow Advisors' Ted Oakley on AI excess, the apartment market shakeout, and why liquidity will pay next year
 
-**Subtitle:** In a wide-ranging year-end conversation with Steve Financially's Kai, veteran money manager Ted Oakley of Oxbow Advisors laid out the case for defensiveness heading into 2027 — a mix of Treasury-heavy portfolios, selective value stocks, and a growing role for gold and gold miners.
+**In a wide-ranging year-end conversation with Steve Financially's Kai, veteran money manager Ted Oakley of Oxbow Advisors laid out the case for defensiveness heading into 2027 — a mix of Treasury-heavy portfolios, selective value stocks, and a growing role for gold and gold miners.
 
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title: "'Shock And Awe' In September: Energy, Food ‘Going To The Moon’ | Jeff Currie"
 date: 2026-09-07
 category: Finance
-excerpt: "**Subtitle:** Why the focus on crude oil is a distraction, and why diesel, grains, and precious metals are the true signals of the current inflationary environment."
+excerpt: "**Why the focus on crude oil is a distraction, and why diesel, grains, and precious metals are the true signals of the current inflationary environment."
 word_count: 1607
 video_url: "jqjTohDCWgo"
 original_title: "'Shock And Awe' In September: Energy, Food ‘Going To The Moon’ | Jeff Currie"
@@ -11,7 +11,7 @@ channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Why the focus on crude oil is a distraction, and why diesel, grains, and precious metals are the true signals of the current inflationary environment.
+**Why the focus on crude oil is a distraction, and why diesel, grains, and precious metals are the true signals of the current inflationary environment.
 
 ## Introduction
 

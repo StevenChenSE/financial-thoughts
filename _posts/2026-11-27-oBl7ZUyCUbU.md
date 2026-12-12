@@ -3,7 +3,7 @@ layout: post
 title: "‘Apocalyptic Crash’: Markets Face 50% Downside, It's Not Over... | Clem Chambers"
 date: 2026-11-27
 category: Finance
-excerpt: "**Subtitle:** Clem Chambers analyzes the 'fork in the road' for the US economy, arguing that only aggressive monetary printing can prevent systemic collapse."
+excerpt: "**Clem Chambers analyzes the 'fork in the road' for the US economy, arguing that only aggressive monetary printing can prevent systemic collapse."
 word_count: 1162
 video_url: "oBl7ZUyCUbU"
 original_title: "‘Apocalyptic Crash’: Markets Face 50% Downside, It's Not Over... | Clem Chambers"
@@ -11,7 +11,7 @@ channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Clem Chambers analyzes the "fork in the road" for the US economy, arguing that only aggressive monetary printing can prevent systemic collapse.
+**Clem Chambers analyzes the "fork in the road" for the US economy, arguing that only aggressive monetary printing can prevent systemic collapse.
 
 ## Introduction
 

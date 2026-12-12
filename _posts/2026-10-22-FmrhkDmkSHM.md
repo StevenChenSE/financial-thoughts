@@ -3,7 +3,7 @@ layout: post
 title: "🔴 They Just Ran Out Of Fuel (We've Never Seen Anything Like This) | Andy Hoese"
 date: 2026-10-22
 category: Finance
-excerpt: "**Subtitle:** A macro analysis of the impending collision between global energy deficits, bond market instability, and the inevitable rotation into hard assets."
+excerpt: "**A macro analysis of the impending collision between global energy deficits, bond market instability, and the inevitable rotation into hard assets."
 word_count: 1164
 video_url: "FmrhkDmkSHM"
 original_title: "🔴 They Just Ran Out Of Fuel (We've Never Seen Anything Like This) | Andy Hoese"
@@ -11,7 +11,7 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** A macro analysis of the impending collision between global energy deficits, bond market instability, and the inevitable rotation into hard assets.
+**A macro analysis of the impending collision between global energy deficits, bond market instability, and the inevitable rotation into hard assets.
 
 ## Introduction
 

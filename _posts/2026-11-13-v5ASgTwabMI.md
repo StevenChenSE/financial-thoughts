@@ -3,7 +3,7 @@ layout: post
 title: "🔴 BRACE YOURSELF! All Hell To Break Loose Within 72 Hours Of The Financial Crisis | Bill Holter"
 date: 2026-11-13
 category: Finance
-excerpt: "**Subtitle:** *Why the Fed’s rate decisions and rising debt service costs signal an inevitable market reset*"
+excerpt: "***Why the Fed’s rate decisions and rising debt service costs signal an inevitable market reset*"
 word_count: 966
 video_url: "v5ASgTwabMI"
 original_title: "🔴 BRACE YOURSELF! All Hell To Break Loose Within 72 Hours Of The Financial Crisis | Bill Holter"
@@ -11,7 +11,7 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** *Why the Fed’s rate decisions and rising debt service costs signal an inevitable market reset*
+***Why the Fed’s rate decisions and rising debt service costs signal an inevitable market reset*
 
 In a stark warning delivered on November 10, 2026, financial analyst Bill Holter joined host Danny of *Capital Kosm* to discuss the precarious state of the global financial system. Holter argues that the combination of record-high US debt, rising interest rates, and fragile credit markets creates a scenario where a systemic collapse is not just possible, but mathematically inevitable. His central thesis: when credit stops working, the real economy halts, leaving individuals to fend for themselves within 72 hours.
 

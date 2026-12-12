@@ -3,7 +3,7 @@ layout: post
 title: "🔴 Francis Hunt's HUGE Alarm To Gold & Silver Buyers"
 date: 2026-07-16
 category: Finance
-excerpt: "**Subtitle:** Francis Hunt analyzes inflation data, technical breakouts in yields, the 'B2B landlording' data center boom, and the long-term trajectory for precious metals."
+excerpt: "**Francis Hunt analyzes inflation data, technical breakouts in yields, the 'B2B landlording' data center boom, and the long-term trajectory for precious metals."
 word_count: 883
 video_url: "THvz3cwyGNk"
 original_title: "🔴 Francis Hunt's HUGE Alarm To Gold & Silver Buyers"
@@ -11,7 +11,7 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Francis Hunt analyzes inflation data, technical breakouts in yields, the "B2B landlording" data center boom, and the long-term trajectory for precious metals.
+**Francis Hunt analyzes inflation data, technical breakouts in yields, the "B2B landlording" data center boom, and the long-term trajectory for precious metals.
 
 ## Introduction
 

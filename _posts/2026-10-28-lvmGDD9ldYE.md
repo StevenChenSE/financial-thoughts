@@ -3,7 +3,7 @@ layout: post
 title: "🔴 Worldwide Revolution Is Coming (things are about to break down) | Bob Moriarty"
 date: 2026-10-28
 category: Finance
-excerpt: "**Subtitle:** From European riots to the AI bubble burst, why we are at a historic inflection point."
+excerpt: "**From European riots to the AI bubble burst, why we are at a historic inflection point."
 word_count: 1053
 video_url: "lvmGDD9ldYE"
 original_title: "🔴 Worldwide Revolution Is Coming (things are about to break down) | Bob Moriarty"
@@ -11,7 +11,7 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** From European riots to the AI bubble burst, why we are at a historic inflection point.
+**From European riots to the AI bubble burst, why we are at a historic inflection point.
 
 ## Introduction
 

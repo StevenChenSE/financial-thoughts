@@ -11,7 +11,7 @@ channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-## Subtitle: Why the US Treasury’s aggressive move to cap long-end yields is reshaping the bond market and signaling a shift in economic strategy.
+## Why the US Treasury’s aggressive move to cap long-end yields is reshaping the bond market and signaling a shift in economic strategy.
 
 ## Introduction
 

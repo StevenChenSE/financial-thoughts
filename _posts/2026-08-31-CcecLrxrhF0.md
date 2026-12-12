@@ -3,7 +3,7 @@ layout: post
 title: "Fed Sparks Market Bloodbath: Rate Hikes Coming Back? | Collin Martin"
 date: 2026-08-31
 category: Finance
-excerpt: "**Subtitle:** Analysis of Kevin Warsh's hawkish Jackson Hole speech, the Treasury's bond buyback response, and the outlook for inflation and corporate credit."
+excerpt: "**Analysis of Kevin Warsh's hawkish Jackson Hole speech, the Treasury's bond buyback response, and the outlook for inflation and corporate credit."
 word_count: 767
 video_url: "CcecLrxrhF0"
 original_title: "Fed Sparks Market Bloodbath: Rate Hikes Coming Back? | Collin Martin"
@@ -11,7 +11,7 @@ channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Analysis of Kevin Warsh's hawkish Jackson Hole speech, the Treasury's bond buyback response, and the outlook for inflation and corporate credit.
+**Analysis of Kevin Warsh's hawkish Jackson Hole speech, the Treasury's bond buyback response, and the outlook for inflation and corporate credit.
 
 ## Introduction
 

@@ -3,7 +3,7 @@ layout: post
 title: "🔴 1 Major Country Could Go Bankrupt Soon (Here's Who) | Bob Moriarty"
 date: 2026-10-13
 category: Finance
-excerpt: "**Subtitle: A Deep Dive into Bond Market Stress, AI Valuations, and Geopolitical Risks**"
+excerpt: "**A Deep Dive into Bond Market Stress, AI Valuations, and Geopolitical Risks**"
 word_count: 1180
 video_url: "J0OOwTLihsE"
 original_title: "🔴 1 Major Country Could Go Bankrupt Soon (Here's Who) | Bob Moriarty"
@@ -11,7 +11,7 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle: A Deep Dive into Bond Market Stress, AI Valuations, and Geopolitical Risks**
+**A Deep Dive into Bond Market Stress, AI Valuations, and Geopolitical Risks**
 
 ## Introduction
 

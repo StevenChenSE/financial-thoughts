@@ -3,7 +3,7 @@ layout: post
 title: "Rates To Jump 50 Basis Points: ‘Red Zone’ Next Warns Economist Steve Hanke"
 date: 2026-09-03
 category: Finance
-excerpt: "**Subtitle:** Economist Steve Hanke warns that rapid money supply growth and the escalating Iran conflict are pushing US Treasury yields into the 'red zone.'"
+excerpt: "**Economist Steve Hanke warns that rapid money supply growth and the escalating Iran conflict are pushing US Treasury yields into the 'red zone.'"
 word_count: 933
 video_url: "uc7hkdqrink"
 original_title: "Rates To Jump 50 Basis Points: ‘Red Zone’ Next Warns Economist Steve Hanke"
@@ -11,7 +11,7 @@ channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Economist Steve Hanke warns that rapid money supply growth and the escalating Iran conflict are pushing US Treasury yields into the "red zone."
+**Economist Steve Hanke warns that rapid money supply growth and the escalating Iran conflict are pushing US Treasury yields into the "red zone."
 
 ## Introduction
 

@@ -3,7 +3,7 @@ layout: post
 title: "Michael Oliver: Silver's Last Chance Before the Next Leg Up"
 date: 2026-12-12
 category: finance
-excerpt: "**Michael Oliver on why silver's 60% collapse looks like 2008, not the end of the bull market — and the exact levels where he says he'll 'pound the table.'**"
+excerpt: "Michael Oliver on why silver's 60% collapse looks like 2008, not the end of the bull market — and the exact levels where he says he'll 'pound the table.'"
 word_count: 2040
 video_url: "VHgY2ZvLGBs"
 original_title: "“If You’re Not In Silver, This Is Your Last Chance” – Michael Oliver Stands By $500 Call"
@@ -15,7 +15,7 @@ model: "qwen4-35b-a3b-ud-q4_k_xl"
 
 ## Introduction
 
-Michael Oliver, founder of Momentum Structural Analysis (MSA), made one of the most aggressive precious metals calls in recent memory: silver to $300–$500, possibly further. Silver then exploded past $100 before crashing more than 60% into the low $40s and mid-$60s range. The direction was right; the timing was wrong, and the correction came harder and faster than expected.
+Michael Oliver, founder of Momentum Structural Analysis (MSA), made one of the most aggressive precious metals calls in recent memory: silver to $300–$500, possibly further. Silver then exploded past $100 before crashing more than 60% into the low $40s. The direction was right; the timing was wrong, and the correction came harder and faster than expected.
 
 In a new interview with Daniela Cambon of The Danny Report, Oliver is not backing down. He says the sell-off is over, that gold and silver triggered his first buy signal on the close just days ago, and that the next, higher-conviction signal sits in the low $4,000s for gold and the low $50s for silver. He remains roughly 95% allocated to silver and silver miners — and he believes the next leg of this bull market could be even more explosive than the first.
 
@@ -106,7 +106,7 @@ Daniela Cambon raised the question of whether gold ownership could be criminaliz
 
 ## Institutional Allocation: The 60/40 Rule Is Dead
 
-Oliver cites **Morgan Stanley's CIO**, who said last September that the 60/40 portfolio should become **60% stocks, 20% bonds, 20% gold.**
+Oliver cites **Morgan Stanley's CIO**, who said in September of last year that the 60/40 portfolio should become **60% stocks, 20% bonds, 20% gold.**
 
 "He's right on that," Oliver says. Large, experienced asset managers know that bonds and gold have been the two safe havens during stock market bear markets — but they now know bonds are a big question mark. Investors don't need to turn bearish to reallocate; simply becoming "questionable" on equities and shifting 5–10% of a portfolio into safer categories is enough.
 

@@ -3,7 +3,7 @@ layout: post
 title: "Bond Market About To Flip: A Major Shakeup Is Coming | Jim Welsh"
 date: 2026-10-20
 category: Finance
-excerpt: "**Subtitle:** Macro analyst Jim Welsh analyzes the parallels to Black Monday, the fragility of the AI trade, and why Treasury yields are nearing a critical turning point."
+excerpt: "**Macro analyst Jim Welsh analyzes the parallels to Black Monday, the fragility of the AI trade, and why Treasury yields are nearing a critical turning point."
 word_count: 1124
 video_url: "m9GxsKUhydM"
 original_title: "Bond Market About To Flip: A Major Shakeup Is Coming | Jim Welsh"
@@ -11,7 +11,7 @@ channel_name: "David Lin"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Macro analyst Jim Welsh analyzes the parallels to Black Monday, the fragility of the AI trade, and why Treasury yields are nearing a critical turning point.
+**Macro analyst Jim Welsh analyzes the parallels to Black Monday, the fragility of the AI trade, and why Treasury yields are nearing a critical turning point.
 
 ## Introduction
 

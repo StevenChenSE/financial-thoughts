@@ -3,7 +3,7 @@ layout: post
 title: "‘Extreme Volatility’ Ahead: Market’s ‘Most Mispriced Opportunity’ Revealed | Gianni Kovacevic"
 date: 2026-08-31
 category: Finance
-excerpt: "**Subtitle:** Investor Gianni Kovacevic breaks down the electrification supercycle, the direct lithium extraction breakthrough, and the extreme volatility looming over global markets."
+excerpt: "**Investor Gianni Kovacevic breaks down the electrification supercycle, the direct lithium extraction breakthrough, and the extreme volatility looming over global markets."
 word_count: 1228
 video_url: "xs_LdlAFIgo"
 original_title: "‘Extreme Volatility’ Ahead: Market’s ‘Most Mispriced Opportunity’ Revealed | Gianni Kovacevic"
@@ -11,7 +11,7 @@ channel_name: "David Lin "
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** Investor Gianni Kovacevic breaks down the electrification supercycle, the direct lithium extraction breakthrough, and the extreme volatility looming over global markets.
+**Investor Gianni Kovacevic breaks down the electrification supercycle, the direct lithium extraction breakthrough, and the extreme volatility looming over global markets.
 
 ## Introduction
 

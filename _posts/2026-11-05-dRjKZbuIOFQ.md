@@ -3,7 +3,7 @@ layout: post
 title: "🔴 BREAKING! GOLD & SILVER EXPLODE, OIL CRASHES, US ELECTIONS SHOCK THE MARKET | Chris Vermeulen"
 date: 2026-11-05
 category: Finance
-excerpt: "**Subtitle: Technical analysis of post-election market movements, the AI bubble cooling, and commodity trends**"
+excerpt: "**Technical analysis of post-election market movements, the AI bubble cooling, and commodity trends**"
 word_count: 1029
 video_url: "dRjKZbuIOFQ"
 original_title: "🔴 BREAKING! GOLD & SILVER EXPLODE, OIL CRASHES, US ELECTIONS SHOCK THE MARKET | Chris Vermeulen"
@@ -11,7 +11,7 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle: Technical analysis of post-election market movements, the AI bubble cooling, and commodity trends**
+**Technical analysis of post-election market movements, the AI bubble cooling, and commodity trends**
 
 ## Introduction
 
