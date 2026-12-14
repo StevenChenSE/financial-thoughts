@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>George Noble: Be Careful — Gold, Silver, Miners Set Up</title>
+  <meta name="description" content="**Guest:** George Noble — former Fidelity #1 mutual fund manager, assistant to Peter Lynch, managing partner of Noble Capital Advisors">
+  <link rel="icon" type="image/svg+xml" href="/financial-thoughts/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #fafbfc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f0f2f5;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-tertiary: #94a3b8;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-light: #eff6ff;
+      --accent-glow: rgba(37, 99, 235, 0.15);
+      --border: #e2e8f0;
+      --border-hover: #cbd5e1;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --header-bg: rgba(255, 255, 255, 0.8);
+      --header-border: rgba(226, 232, 240, 0.6);
+      --footer-bg: #0f172a;
+      --footer-text: #94a3b8;
+      --code-bg: #f1f5f9;
+      --gradient-hero: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #1e40af 100%);
+      --gradient-accent: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      --category-finance: #2563eb;
+      --category-finance-bg: #eff6ff;
+      --category-investing: #059669;
+      --category-investing-bg: #ecfdf5;
+      --category-economy: #d97706;
+      --category-economy-bg: #fffbeb;
+      --category-crypto: #7c3aed;
+      --category-crypto-bg: #f5f3ff;
+      --category-default: #64748b;
+      --category-default-bg: #f1f5f9;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #0b1120;
+      --bg-secondary: #111827;
+      --bg-tertiary: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-tertiary: #64748b;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --accent-light: #1e3a5f;
+      --accent-glow: rgba(59, 130, 246, 0.2);
+      --border: #1e293b;
+      --border-hover: #334155;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+      --header-bg: rgba(11, 17, 32, 0.85);
+      --header-border: rgba(30, 41, 59, 0.6);
+      --footer-bg: #050a15;
+      --footer-text: #64748b;
+      --code-bg: #1e293b;
+      --gradient-hero: linear-gradient(135deg, #050a15 0%, #0f172a 50%, #1e293b 100%);
+      --category-finance-bg: #1e3a5f;
+      --category-investing-bg: #064e3b;
+      --category-economy-bg: #78350f;
+      --category-crypto-bg: #4c1d95;
+      --category-default-bg: #1e293b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-primary); }
+    ::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--text-tertiary); }
+
+    /* ── Reading Progress Bar ── */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: var(--gradient-accent);
+      z-index: 1000;
+      transition: width 0.1s ease;
+    }
+
+    /* ── Header ── */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--header-bg);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--header-border);
+      transition: all 0.3s ease;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--gradient-accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 16px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .nav { display: flex; align-items: center; gap: 8px; }
+
+    .nav-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+      background: var(--bg-tertiary);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .theme-toggle {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+      margin-left: 8px;
+    }
+
+    .theme-toggle:hover {
+      background: var(--border);
+      color: var(--text-primary);
+      transform: scale(1.05);
+    }
+
+    /* ── Main Content ── */
+    .main-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+
+    /* ── Hero Section ── */
+    .hero-section {
+      background: var(--gradient-hero);
+      border-radius: var(--radius-xl);
+      padding: 64px 48px;
+      margin-bottom: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.3) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.2) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: #34d399;
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+    }
+
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-stat-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero-stat-label {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.5);
+      font-weight: 500;
+    }
+
+    /* ── Section Header ── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .section-filter {
+      display: flex;
+      gap: 6px;
+    }
+
+    .filter-btn {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* ── Article Grid ── */
+    .article-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .article-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .article-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-accent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .article-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-2px);
+    }
+
+    .article-card:hover::before {
+      opacity: 1;
+    }
+
+    .article-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .article-category {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .category-finance { color: var(--category-finance); background: var(--category-finance-bg); }
+    .category-investing { color: var(--category-investing); background: var(--category-investing-bg); }
+    .category-economy { color: var(--category-economy); background: var(--category-economy-bg); }
+    .category-crypto { color: var(--category-crypto); background: var(--category-crypto-bg); }
+    .category-default { color: var(--category-default); background: var(--category-default-bg); }
+
+    .article-video-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--text-tertiary);
+      font-weight: 500;
+    }
+
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-excerpt {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 18px;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ── Featured Article ── */
+    .featured-card {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      padding: 32px;
+    }
+
+    .featured-card .article-title {
+      font-size: 26px;
+      -webkit-line-clamp: 4;
+    }
+
+    .featured-card .article-excerpt {
+      -webkit-line-clamp: 4;
+    }
+
+    .featured-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    /* ── Pagination ── */
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap; /* safety net: wrap instead of overflowing (2026-12-12) */
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .page-ellipsis {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 40px;
+      color: var(--text-tertiary);
+      font-size: 14px;
+      letter-spacing: 2px;
+      user-select: none;
+    }
+
+    .page-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      height: 40px;
+      padding: 0 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .page-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .page-link.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .page-link.nav-link-btn {
+      font-weight: 600;
+    }
+
+    /* ── Article Detail ── */
+    .article-detail {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 0;
+      margin-bottom: 24px;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    .article-header {
+      margin-bottom: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-header .article-category {
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .article-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+    }
+
+    .article-header-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--text-tertiary);
+    }
+
+    .meta-separator {
+      width: 4px;
+      height: 4px;
+      background: var(--text-tertiary);
+      border-radius: 50%;
+    }
+
+    /* ── Video Link Card ── */
+    .video-link-card {
+      background: var(--accent-light);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: all 0.2s ease;
+    }
+
+    .video-link-card:hover {
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .video-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .video-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: #fff;
+    }
+
+    .video-info { flex: 1; }
+
+    .video-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .video-link:hover { text-decoration: underline; }
+
+    .video-meta {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* ── Content / Markdown ── */
+    .article-content {
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--text-primary);
+    }
+
+    .article-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      margin: 48px 0 20px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .article-content h3 {
+      font-size: 22px;
+      font-weight: 600;
+      margin: 36px 0 16px;
+      color: var(--text-primary);
+    }
+
+    .article-content p { margin-bottom: 20px; }
+
+    .article-content a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .article-content a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .article-content strong { font-weight: 600; }
+
+    .article-content ul, .article-content ol {
+      margin-bottom: 20px;
+      padding-left: 24px;
+    }
+
+    .article-content li { margin-bottom: 8px; }
+
+    .article-content blockquote {
+      border-left: 4px solid var(--accent);
+      padding: 16px 24px;
+      margin: 24px 0;
+      background: var(--bg-tertiary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .article-content code {
+      background: var(--code-bg);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+    }
+
+    .article-content pre {
+      background: var(--code-bg);
+      padding: 20px;
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+
+    .article-content pre code {
+      background: none;
+      padding: 0;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      border-radius: var(--radius-md);
+      margin: 24px 0;
+    }
+
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid var(--border);
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    .article-content th {
+      background: var(--bg-tertiary);
+      font-weight: 600;
+    }
+
+    .article-content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: var(--footer-bg);
+      padding: 48px 24px;
+      margin-top: 80px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .footer-copy {
+      font-size: 14px;
+      color: var(--footer-text);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-links a {
+      color: var(--footer-text);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover { color: #fff; }
+
+    /* ── Animations ── */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-in {
+      animation: fadeInUp 0.5s ease forwards;
+    }
+
+    .article-card { animation: fadeInUp 0.5s ease forwards; }
+    .article-card:nth-child(1) { animation-delay: 0.05s; }
+    .article-card:nth-child(2) { animation-delay: 0.1s; }
+    .article-card:nth-child(3) { animation-delay: 0.15s; }
+    .article-card:nth-child(4) { animation-delay: 0.2s; }
+    .article-card:nth-child(5) { animation-delay: 0.25s; }
+    .article-card:nth-child(6) { animation-delay: 0.3s; }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .header-inner { padding: 0 16px; height: 56px; }
+      .logo-text { font-size: 17px; }
+      .nav-link { padding: 6px 10px; font-size: 13px; }
+      .main-content { padding: 20px 16px 48px; }
+      .hero-section { padding: 40px 24px; border-radius: var(--radius-lg); }
+      .hero-title { font-size: 32px; }
+      .hero-subtitle { font-size: 16px; }
+      .hero-stats { gap: 24px; }
+      .hero-stat-value { font-size: 24px; }
+      .article-grid { grid-template-columns: 1fr; gap: 16px; }
+      .featured-card { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+      .featured-card .article-title { font-size: 22px; }
+      .section-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .section-title { font-size: 24px; }
+      .article-header h1 { font-size: 28px; }
+      .article-content { font-size: 16px; }
+      .article-content h2 { font-size: 24px; }
+      .footer-inner { flex-direction: column; gap: 24px; text-align: center; }
+      .video-link-card { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats { flex-direction: column; gap: 16px; }
+      .section-filter { flex-wrap: wrap; }
+      .article-header-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .meta-separator { display: none; }
+      .pagination { gap: 6px; }
+      .page-link { min-width: 36px; height: 36px; padding: 0 10px; font-size: 13px; }
+      .page-ellipsis { height: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="/financial-thoughts/" class="logo">
+        <div class="logo-icon">F</div>
+        <span class="logo-text">Financial Thoughts</span>
+      </a>
+      <nav class="nav">
+        <a href="/financial-thoughts/" class="nav-link">Home</a>
+        <a href="/financial-thoughts/#articles" class="nav-link">Articles</a>
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <article class="article-detail">
+  <a href="/financial-thoughts/" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    Back to Articles
+  </a>
+
+  <div class="article-header">
+    
+    <span class="article-category category-finance">finance</span>
+    <h1>George Noble: Be Careful — Gold, Silver, Miners Set Up</h1>
+    <div class="article-header-meta">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: -2px; margin-right: 4px;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        December 14, 2026
+      </span>
+      <span class="meta-separator"></span>
+      
+        <span>3146 words</span>
+        <span class="meta-separator"></span>
+      
+      
+      
+        <span>Metals and Miners</span>
+      
+    </div>
+  </div>
+
+  
+  <div class="video-link-card">
+    <div class="video-icon">
+      <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+    </div>
+    <div class="video-info">
+      <a href="https://www.youtube.com/watch?v=tOnR8qk8318" target="_blank" class="video-link">
+        Watch Source Video
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+      <div class="video-meta">
+        GEORGE NOBLE | The time is coming for gold, silver and mining stocks! · 
+        Metals and Miners
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="article-content">
+    <h2 id="fidelitys-former-top-mutual-fund-manager-explains-why-hes-short-ai-negative-on-bonds-and-constructive-on-precious-metals">Fidelity’s former top mutual fund manager explains why he’s short AI, negative on bonds, and constructive on precious metals</h2>
+
+<p><strong>Guest:</strong> George Noble — former Fidelity #1 mutual fund manager, assistant to Peter Lynch, managing partner of Noble Capital Advisors
+<strong>Host:</strong> Gary Baumgarten, <em>Metals and Miners</em></p>
+
+<hr />
+
+<h2 id="the-big-takeaway-be-careful">The Big Takeaway: “Be Careful”</h2>
+
+<p>Gary Baumgarten opens by asking George Noble for the single takeaway he wants listeners to remember. The answer is short: <strong>be careful</strong>.</p>
+
+<p>Noble invokes the Hippocratic Oath’s first rule — do no harm — and points to Stan Druckenmiller’s recent comments that after a very good few years, he has little visibility, has never been more confused, and is waiting to see how things play out. Another sharp macro thinker Noble recently interviewed made the same point: overnight cash at 4½% “kind of looks pretty good” and there isn’t a lot to buy.</p>
+
+<p>His advice splits into two camps:</p>
+
+<ul>
+  <li><strong>For the shorts:</strong> fine, if that’s your comfort zone. Noble is comfortable on the short side.</li>
+  <li><strong>For “the normies” and the well-adjusted:</strong> avoid tech stocks and just don’t lose money.</li>
+</ul>
+
+<p>“There’s a time to play hard and a time to not play so hard,” he says. “Now’s one of those times where I think you have to really be cautious.” But because this is a metals and mining show, he adds: “I think the time is coming for gold and silver and the mining stocks.”</p>
+
+<hr />
+
+<h2 id="reading-the-tape-the-fed-gold-and-the-indexes">Reading the Tape: The Fed, Gold and the Indexes</h2>
+
+<p>The Fed recently voted unanimously to raise rates 25 basis points and signaled two more hikes likely in the pipeline. Gold dumped hard, then pivoted and rose sharply — before everything sold off together, with the Dow, S&amp;P and Nasdaq all falling sharply and gold giving back much of its gain.</p>
+
+<p>Noble’s framing on the Fed is blunt:</p>
+
+<ol>
+  <li><strong>He doesn’t spend much time on the Fed</strong> because “nobody in the Fed knows what it’s doing,” and because the Fed tends to follow the market.</li>
+  <li><strong>The market believes the Fed will keep hiking</strong> — “they want more cowbell and they’re not going to get it.”</li>
+  <li><strong>There are more than two mandates.</strong> Beyond the dual mandate of full employment and price stability, Noble argues there’s a de facto third mandate — <em>number go up</em> — plus a fourth that strays into social policy.</li>
+</ol>
+
+<p>His core puzzle: <strong>unemployment is 4.1%, inflation is sticky around 3.3%, and the Fed has missed its inflation target for something like 68 consecutive months. Why on earth would they ease?</strong> “I don’t recall that making sure AI stocks go up is part of the Fed mandate.”</p>
+
+<p>On the job numbers, he cautions against reading a soft payrolls print as pure weakness: the labor force isn’t growing because of immigration policy, so the breakeven for job creation has collapsed from 150–200k a month to somewhere in the single digits to low tens of thousands.</p>
+
+<p>He does credit Kevin Warsh as “not stupid” — noting Warsh worked with and for Stan Druckenmiller — but says the market is going through a <strong>regime change</strong> and hates the path to get there. “It’s not prediction, it’s path,” Noble says. Markets would rather cut next week than hike twice and cut in six months. It’s almost as if “they got to break the stock market or the economy before we get to the rate cuts.”</p>
+
+<hr />
+
+<h2 id="the-fiscal-math-isnt-mathing">The Fiscal Math Isn’t Mathing</h2>
+
+<p>Baumgarten raises the fiscal angle: in the 2022–23 drawdown, tax receipts fell sharply, and today’s interest expense and budget deficit dwarf that episode. The deficit has recently been running around $3 trillion annualized, with roughly $800 billion of bills to roll in the first quarter of next year.</p>
+
+<p>Noble agrees the math is broken — “as they would say on X, the math is not mathing” — and cites <strong>Louis Gave of Gavekal</strong>: policy options in a disinflationary, recession-risk world are very different from a world where inflation is sticky above 3% and the labor market is still tight.</p>
+
+<h3 id="michael-howell-and-the-liquidity-framework">Michael Howell and the liquidity framework</h3>
+
+<p>Noble repeatedly points listeners to <strong>Michael Howell of CrossBorder Capital</strong>, whom he nicknamed “the Liquidity King” (a nod to Bill Gross as the Bond King) and claims credit for getting Howell onto social media and podcasts back in 2022.</p>
+
+<p>Howell has been cautious since the start of the year on liquidity: inflation concerns persist, the market is worried about the future path of fiscal policy, and there’s no real scope to cut rates. His framework, per Noble: <strong>“all money has to be somewhere all the time.”</strong> Money not absorbed by the real economy flows into the capital markets — which is why a good economy doesn’t automatically produce a good stock market.</p>
+
+<p>Baumgarten adds that Howell has also argued <strong>China is withholding liquidity</strong>, not wanting those dollars to flow into US Treasuries, and is waiting for the US to capitulate first.</p>
+
+<p>Noble’s aside for the audience: don’t feel obligated to pay for Substacks — most serious writers, Howell included, publish free content across video, podcast and X.</p>
+
+<hr />
+
+<h2 id="the-ai-trade-enron-nvidia">The AI Trade: “Enron Nvidia”</h2>
+
+<p>Noble doesn’t mince words about the sector that has driven US capital markets, which Baumgarten notes represents 50–60% of US equities and underpins growth via capex.</p>
+
+<h3 id="reflexivity-vendor-financing-and-circularity">Reflexivity, vendor financing and circularity</h3>
+
+<p>Normally: sales up, profits up, stock price up. With AI infrastructure, Noble argues the picture is inverted. With the exception of Nvidia, these companies are <strong>cash-flow negative</strong> and have grown through vendor financing, Ponzi financing and circular deals. “All roads lead through Nvidia,” he says — dubbing it the <strong>“Bank of AI.”</strong></p>
+
+<p>He revises his earlier line that the “Bank of Nvidia is closing” to: <strong>“it’s under federal supervision, and the chief loan officer left”</strong> — then had to be brought back because he’s the only one who understands the side deals. “They’re holding it together with smoke and mirrors.”</p>
+
+<h3 id="the-enron-comparison">The Enron comparison</h3>
+
+<p>Baumgarten asks about the comparison Noble keeps making. Noble leans in:</p>
+
+<ul>
+  <li>Enron was a total scam; Nvidia makes cash flow — “but let’s not talk about how it’s different, let’s talk about how it’s similar.”</li>
+  <li>The similarity is the <strong>fraud</strong> and, more importantly, <strong>the shock and horror investors will feel as the layers of the onion get peeled back</strong>.</li>
+  <li>Pattern recognition from 2001–02: “You’re watching the dealer counting cards… there was no surprise. You knew it was going to go from bad to worse. It’s like Bear Stearns — they’re telling half truths, not answering questions.”</li>
+  <li>The kicker: <strong>when Nvidia was added to the S&amp;P, it replaced Enron.</strong> “Karma’s a — as they say.”</li>
+</ul>
+
+<p>On Jensen Huang himself, Noble is skeptical of the congressional testimony — “I don’t know,” “I forgot,” or taking the fifth 268 times — from a man Dan Ives says he’s known for years and who can recall what coffee he had in an Italian café three years ago. Noble also notes Huang’s famously flat organization with some 60 direct reports, calling it a control-freak structure that somehow never produced oversight.</p>
+
+<p>He expects the board to go, Huang to go, and a steady diet of “inconvenient questions” once Democrats take control of Congress next month. He also notes Trump’s expendability: once you’re no longer of use, he’s on the record saying Congress should do what it needs to do on Huang.</p>
+
+<h3 id="the-credit-market-is-the-tell">The credit market is the tell</h3>
+
+<p>Noble points to <strong>Nvidia CDS going through the roof</strong>, plus stress in <strong>CoreWeave bonds, Oracle bonds</strong> and the neo clouds. “The equity guys might be the dreamers. The credit markets are the smart guys — they’re more concerned about getting paid back.”</p>
+
+<p>He says CoreWeave CDS at one point priced in something like a <strong>60% chance of bankruptcy within five years</strong>, and cites the halt in construction at a large data center project as evidence this is “not a one-off.” His conclusion: <strong>availability of credit to the AI ecosystem is now contracting.</strong> Noble Capital is short CoreWeave, Oracle (from 188), Iron Mountain (from the mid-40s) and Nvidia (from 170), having turned negative in Q2.</p>
+
+<hr />
+
+<h2 id="the-nvidia-back-of-the-envelope-math">The Nvidia Back-of-the-Envelope Math</h2>
+
+<p>Noble’s bear case doesn’t require fraud allegations — just arithmetic and the China exposure.</p>
+
+<p>Citing <strong>Julian Garret of Macro Strategy Partners</strong>, he asks: <em>Is Nvidia about to do a Cisco?</em> In September 2000, Cisco’s orders were running <strong>+70% year over year</strong>; four months later, by January, they were <strong>−30%</strong>. Sales declined 36%; the stock fell 90%. Double- and triple-ordering during a chip frenzy flips just as fast.</p>
+
+<p>His stylized example, using “Gary as CEO of Nvidia”:</p>
+
+<ul>
+  <li>Sales: 1,000. Profits: 500. Net margin ~55% (75% gross margin).</li>
+  <li>Lose 30% of sales to export controls: 300 of revenue disappears.</li>
+  <li>Incremental margin is 75%, so 225 of profit evaporates.</li>
+  <li>Profits fall from 500 to 275 <strong>before</strong> order cancellations and before pricing collapses in the rest of the business.</li>
+</ul>
+
+<p>Investors, he argues, have yet to comprehend the <strong>negative operating leverage</strong>. Strip out China, normalize super-normal margins, and “it’s easy to get to a dollar 25 in earnings.” At a 20 P/E, that’s $25 versus a stock at $125. “Maybe it goes to 75 or 50. Maybe it goes bankrupt… but it’s easy to see how this stock can fall 75% from here without getting crazy.”</p>
+
+<p>He’s careful to note that Nvidia at ~$125 is down from ~$240 but only back to levels last seen in the summer of 2025 — “not even 18 months” — while the overall market is still up on the year. “This is not a crisis. You want to see a crisis? I’ll show you a crisis.”</p>
+
+<hr />
+
+<h2 id="could-the-ai-bust-be-a-healthy-shakeout-instead">Could the AI Bust Be a Healthy Shakeout Instead?</h2>
+
+<p>Baumgarten floats a more benign scenario: deadwood gets removed, perceived risk falls, capital returns, and the space gets a new upleg — similar to the mid-1998 dip before the final .com blow-off.</p>
+
+<p>Noble assigns that scenario a <strong>very small</strong> probability. “Follow the money. If Oracle and the neo clouds can’t fund themselves, it’s game over.”</p>
+
+<p>He also throws in a historical reminder: the last time tech had a shakeout and then resumed, <strong>it took the Nasdaq 15 years to get back to its old high.</strong></p>
+
+<p>Asked to rate his conviction, Noble: “On a scale of 1 to 10, I’m at an 11.” He compares the setup to past bubbles popping — <strong>Japan 1989, .com 2000, housing stocks 2008</strong> — “wildly overpriced assets fueled by speculation and debt, not by valuation. Once the external capital stops flowing, you have a problem.”</p>
+
+<p>He also stresses the process side of investing: in this business, being right 40% of the time is a great job; baseball at 70% is great. “Making mistakes is a feature, not a bug. The issue is how you deal with your mistakes.”</p>
+
+<h3 id="the-gene-munster-exchange">The Gene Munster exchange</h3>
+
+<p>Noble recounts a debate a month earlier with <strong>Gene Munster</strong>, one of the leading tech bulls on the Street, who called him a permabull. After two minutes, Munster said: “When you’re investigating AI, you have to have faith.”</p>
+
+<p>Noble’s response: “I prefer things like cash flow and dividends and profit. What is this? This is Jim Jones, Jamestown? If it’s faith, dude, it’s over. It’s like, ‘Hey Gary, I got a gold stock I want you to buy. Trust me, bro.’ It doesn’t work that way.”</p>
+
+<hr />
+
+<h2 id="ai-as-the-biggest-misallocation-of-capital-in-history">AI as the Biggest Misallocation of Capital in History</h2>
+
+<p>Noble is explicit: he is <strong>not</strong> bearish on AI as a technology — he uses it himself. He’s bearish on the <strong>valuation</strong> of the companies.</p>
+
+<p>His argument: LLMs are a <strong>commodity</strong>. Open models are eating the frontier models’ lunch, Chinese labs keep shipping cheaper models, and prices keep falling. Trillions are being spent with no demonstrated ROI. He points to <strong>Sam Altman</strong> recently acknowledging revenues running roughly 20% below target, a postponed IPO, and a plethora of cancelled IPOs more broadly. “The story’s starting to slip.”</p>
+
+<p>Crucially, he calls this <strong>worse than dot-com</strong> because of capital intensity: “You did not have trillions of dollars being spent on dot-com the way you have on AI.”</p>
+
+<hr />
+
+<h2 id="gold-silver-and-the-miners">Gold, Silver and the Miners</h2>
+
+<p>Baumgarten notes gold’s historic peaks in 1980 and 2011, both of which took years of consolidation before new uplegs — and asks whether the recent high near <strong>$5,600</strong> marks a similar top.</p>
+
+<p>Noble says he views it <strong>very differently</strong>: “History rhymes, it doesn’t repeat.” He concedes he’s been wrong on gold — he’d said to sell at 5,600 — but notes he was right before that and doubled his money. “The market humbles all of us. It’s always obvious in the postgame show.”</p>
+
+<h3 id="what-happened-in-his-telling">What happened, in his telling</h3>
+
+<ul>
+  <li>Into Q3/Q4 of 2025, <strong>gold, silver and the miners were doing fine</strong> — central bank buying, diversification out of the dollar, “we know the catechism.”</li>
+  <li>Then <strong>“momentum bro” discovered GLD and SLV</strong> as new meme stocks. The move went vertical, many standard deviations above the 200-day moving average.</li>
+  <li>The correction has gone further than anyone expected, but it flushed out the <strong>macro tourists</strong> who piled in.</li>
+  <li><strong>The positioning is much cleaner now</strong>, and the wildly speculative element has been removed from gold and silver names.</li>
+</ul>
+
+<h3 id="why-hes-adding-gold-exposure">Why he’s adding gold exposure</h3>
+
+<p>Noble’s Substack model portfolio is <strong>up roughly 70% this year</strong>, driven largely by being short tech and AI, with energy positions that worked early and have been weaker lately. He’s long gold miners, long some energy, short AI.</p>
+
+<p>He recently <strong>significantly increased gold equity exposure</strong> because the gold stocks have outperformed the metal itself over the past couple of months — “which is usually a harbinger of better things to come.” His read: the market is looking ahead to the day the Fed has to cut.</p>
+
+<p>On the fundamental backdrop: <strong>“The fiscal problems haven’t gone away. The debasement trade hasn’t gone away.”</strong></p>
+
+<hr />
+
+<h2 id="bonds-are-the-inferior-trade">Bonds Are the Inferior Trade</h2>
+
+<p>Noble has been short bonds for much of the year and holds <strong>no bond position now</strong>. He wouldn’t buy bonds here.</p>
+
+<p>“If the economy tanks, bonds may rally — I wouldn’t hold them. There are better ways to play this.” His reasoning: with deficits already at 6–7% and fiscal stress building, a recession could force debt monetization, meaning yields may not fall much and may not stay down.</p>
+
+<p>“If you get $50 in double jeopardy, you’ll have <strong>GDX back at all-time highs in the blink of an eye</strong>. Bonds are the inferior trade. It doesn’t make any sense.”</p>
+
+<p>He also flags the global <strong>rising cost of capital</strong> — the 10-year going from 60 basis points to 5%. “5% on 10 years is not an aberration. The aberration is 60 basis points.” He cites chartist John Williams calling for 8% yields — “without a recession it will go to 8%, and even with a recession it’ll go to 8% because the fiscal deficit explodes.”</p>
+
+<h3 id="housing-and-paper-wealth">Housing and paper wealth</h3>
+
+<p>Higher capital costs have taken housing out nationwide, with prices falling and affordability off the charts. That can only be fixed two ways: rates fall — but “if rates really go down, it’s because we got a freaking depression” — or the asset prices themselves come back into line.</p>
+
+<p>On consumer net worth, Noble notes it has gone from roughly <strong>$110 trillion to $180 trillion</strong> since before the pandemic. “That’s paper wealth. It’s not real money. That’s going to get destroyed, whether in nominal terms or in real terms, one way or the other.”</p>
+
+<p>He closes with the <strong>Alan Greenspan</strong> anecdote from the late 1990s on Social Security: Greenspan assured Congress the US could honor its obligations — “but what I cannot guarantee is what the value of that money will be.” The same logic applies to portfolios, he argues.</p>
+
+<hr />
+
+<h2 id="what-should-ordinary-investors-do">What Should Ordinary Investors Do?</h2>
+
+<p>Asked whether one should be fully in cash plus physical metals, Noble says: <strong>“I could think of worse things to do.”</strong></p>
+
+<p>For well-adjusted investors, his suggestions include:</p>
+
+<ul>
+  <li><strong>Own cash</strong> — overnight money at ~4½%.</li>
+  <li><strong>Tax-free municipal paper</strong> — he notes New York tax-exempt yields offering an effective yield around 6½%, though he questions whether that’s enough given state-level policy risk.</li>
+  <li><strong>Avoid the AI complex</strong> — “to me, neo clouds and AI is like .com in 2000, like Japanese equities in 1989, like housing stocks in 2008. That is the aberration. That’s what I’m attacking.”</li>
+  <li><strong>Respect that shorting is hard</strong> — “You get run over real easy. Trust me, I’ve lost a lot of money shorting stocks.”</li>
+</ul>
+
+<p>His own summary line for the conversation: <strong>“Own gold and short AI. What else do you want to know?”</strong></p>
+
+<hr />
+
+<h2 id="unresolved-revaluing-the-treasurys-gold">Unresolved: Revaluing the Treasury’s Gold</h2>
+
+<p>Baumgarten floats a provocative idea — that the Treasury could break from the Fed, revalue the gold on its books from <strong>$4,222 an ounce</strong> to help pay down debt and improve the fiscal position.</p>
+
+<p>Noble admits he’s read about it and can see how it makes sense, but pushes the question back to the host: “You’re more expert in this subject than I am.”</p>
+
+<hr />
+
+<h2 id="where-to-find-george-noble">Where to Find George Noble</h2>
+
+<ul>
+  <li><strong>X:</strong> @GNoble79</li>
+  <li><strong>YouTube:</strong> George Noble</li>
+  <li><strong>Substack:</strong> <em>The Noble Update</em> — which Noble says has tripled in subscribers over the last four months, with a large amount of free content</li>
+</ul>
+
+<hr />
+
+<h2 id="summary">Summary</h2>
+
+<p>George Noble’s message to <em>Metals and Miners</em> viewers is a two-part one. <strong>First, caution:</strong> with inflation stuck near 3.3% after 68 months of misses, unemployment at 4.1%, a $3 trillion annualized deficit, $800 billion of bills to roll, and a Fed with no real room to cut, he’d rather sit in 4½% cash or tax-exempt paper than chase equities — and he won’t own bonds either, arguing the 10-year’s “aberration” was 60 basis points, not 5%. <strong>Second, the trade:</strong> he calls AI “the biggest misallocation of capital in history,” worse than dot-com because of its capital intensity, and is short Nvidia, Oracle, CoreWeave and others on the belief that contracting credit — visible in CDS spreads and halted data center construction — will break the circular financing that underpins the trade. He runs a back-of-the-envelope Nvidia model showing a 75% downside without needing any fraud narrative, and expects the board and Jensen Huang to go.</p>
+
+<p>Against that, he’s constructive on precious metals. After the momentum-chasing blowoff that took gold, silver and the miners vertical, he believes the speculative froth has been flushed and positioning is far cleaner. Gold equities outperforming the metal is his signal, and he has meaningfully raised gold equity exposure in his model portfolio — up roughly 70% this year — on the view that the fiscal problems and the debasement trade haven’t gone away, and that if the Fed finally blinks, GDX returns to all-time highs “in the blink of an eye.”</p>
+
+<hr />
+<p><em>Article generated using qwen4-35b-a3b-ud-q4_k_xl (asrock backend)</em></p>
+
+  </div>
+</article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Financial Thoughts</span>
+        <span class="footer-copy">© 2026 Financial Thoughts. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="/financial-thoughts/">Home</a>
+        <a href="/financial-thoughts/#articles">Articles</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme management
+    function getTheme() {
+      return localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      const icon = document.getElementById('themeIcon');
+      if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+      localStorage.setItem('theme', theme);
+    }
+
+    function toggleTheme() {
+      applyTheme(getTheme() === 'dark' ? 'light' : 'dark');
+    }
+
+    applyTheme(getTheme());
+
+    // Reading progress bar
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('progressBar');
+      if (!bar) return;
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      bar.style.width = progress + '%';
+    });
+  </script>
+</body>
+</html>
