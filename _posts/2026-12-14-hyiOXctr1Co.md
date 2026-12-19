@@ -3,7 +3,7 @@ layout: post
 title: "🔴 Elite Trader Puts 40% Of His Portfolio HERE (this is insane) | Trader Ferg"
 date: 2026-12-14
 category: Finance
-excerpt: "**Subtitle:** A returned guest on Capital Cosm lays out a hated-sector thesis, a uranium correlation anomaly, and why he refuses to go all-cash"
+excerpt: "A returned guest on Capital Cosm lays out a hated-sector thesis, a uranium correlation anomaly, and why he refuses to go all-cash"
 word_count: 2054
 video_url: "hyiOXctr1Co"
 original_title: "🔴 Elite Trader Puts 40% Of His Portfolio HERE (this is insane) | Trader Ferg"
@@ -11,7 +11,6 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** A returned guest on Capital Cosm lays out a hated-sector thesis, a uranium correlation anomaly, and why he refuses to go all-cash
 
 ## Introduction
 

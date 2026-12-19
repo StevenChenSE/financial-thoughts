@@ -3,7 +3,7 @@ layout: post
 title: "🔴 Rick Rule: The Mining M&A Wave Is Just Beginning (Here's What To Watch)"
 date: 2026-12-18
 category: Finance
-excerpt: "**Subtitle:** The First Majestic Silver acquisition of Endeavour Silver is a template, not an anomaly — and Rick Rule believes resource investors are early in a multi-year consolidation wave."
+excerpt: "The First Majestic Silver acquisition of Endeavour Silver is a template, not an anomaly — and Rick Rule believes resource investors are early in a multi-year consolidation wave."
 word_count: 2961
 video_url: "AKkHeCBuHkI"
 original_title: "🔴 Rick Rule: The Mining M&A Wave Is Just Beginning (Here's What To Watch)"
@@ -11,7 +11,6 @@ channel_name: "CapitalCosm"
 transcription_time: 0.0s
 model: "unknown"
 ---
-**Subtitle:** The First Majestic Silver acquisition of Endeavour Silver is a template, not an anomaly — and Rick Rule believes resource investors are early in a multi-year consolidation wave.
 
 In a wide-ranging interview recorded on December 16, 2026 for his channel, host Danny sits down with natural resource investor Rick Rule to unpack the news of the day: the acquisition of Endeavour Silver (EXK) by First Majestic Silver. But the conversation quickly broadens into a masterclass on why consolidation is coming to the mining sector, how to identify likely targets, and what interest rates, a strengthening dollar, and a resilient US economy mean for gold, silver, copper, and oil in 2027 and beyond.
 
