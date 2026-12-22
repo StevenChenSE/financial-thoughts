@@ -3,7 +3,7 @@ layout: post
 title: "David Hunter: Gold $7,000, Silver $200 Before Global Bust"
 date: 2026-12-22
 category: finance
-excerpt: "*Charlotte McLeod of investingnews.com sits down with David Hunter, chief macro strategist at Contrarian Macro Advisors and a Wall Street veteran of more than 50 years, to review the precious metals c..."
+excerpt: "David Hunter raised his gold target to $7,000 and silver to $200 even as prices fell, then laid out the roadmap from this year's correction to a global bust, a commodity supercycle, and a much lower dollar."
 word_count: 2251
 video_url: "Xkm7gjZyCnE"
 original_title: "David Hunter: Gold to US$7,000, Silver to US$200 — 'Global Bust' to Follow"
@@ -11,15 +11,9 @@ channel_name: "Investing News"
 transcription_time: 57.6s
 model: "qwen4-35b-a3b-ud-q4_k_xl"
 ---
-## Why the veteran macro strategist raised his precious metals targets even as prices fell
-
-*Charlotte McLeod of investingnews.com sits down with David Hunter, chief macro strategist at Contrarian Macro Advisors and a Wall Street veteran of more than 50 years, to review the precious metals correction, the AI-driven equity sell-off, Fed policy, oil, and the long-term roadmap he sees leading to a global bust.*
-
----
-
 ## Introduction: catching up after a rough year for metals
 
-When McLeod and Hunter first spoke in May, his price targets for the following year were gold at US$6,800 and silver at US$180 per ounce. The metals went the other way. Silver, which had surged to US$122, retraced so deeply that the original timeline no longer made sense.
+When McLeod and Hunter first spoke in May, his 2026 price targets were gold at US$6,800 and silver at US$180 per ounce. The metals went the other way. Silver, which had surged to US$122, retraced so deeply that the original timeline no longer made sense.
 
 Rather than abandoning the thesis, Hunter has done something unusual: he raised his targets — gold to US$7,000 and silver to US$200 — while pushing the timeline out. His reasoning is that a deeper correction simply takes longer to work off, and that the fundamental case for a melt-up in equities and a historic run in precious metals remains intact.
 
@@ -50,7 +44,7 @@ The fourth-quarter unwind, he says, can be traced to two things:
 1. **The US midterm elections.** Beyond a expected House flip, Democrats won a broad sweep of Republican states, governorships and congressional seats they had not previously held. The rhetoric about what comes next — including talk of moratoriums on AI build-out and on chip sales to China — is spooking markets, even though Trump remains in the White House with veto power and override capability.
 2. **The AI complex.** The AI trade "blew up," compounded by ongoing revelations around Jensen Huang and rising anxiety in both institutional and retail investor communities.
 
-On levels, Hunter notes a gap down at 6,600 on the S&P and says his worst case is around 5,800 — but stresses that even that would not be *the* bust; his bust scenario involves drawdowns of up to 80%, which would look like 2022 on steroids. Nasdaq's low was down 19% and the S&P more than 13%, meaning the market is still in correction territory, not a bear market by the conventional 20% definition.
+On levels, Hunter notes a gap down at 6,600 on the S&P and says his worst case is around 5,800 — but stresses that even that would not be *the* bust; his bust scenario involves drawdowns of up to 80%, which would look like 2022. Nasdaq's low was down 19% and the S&P more than 13%, meaning the market is still in correction territory, not a bear market by the conventional 20% definition.
 
 He also flags concerns that are weighing on sentiment: cyber-security fears that AI in the hands of hackers could compress months of work into days and threaten the financial system itself. He considers a systemic event unlikely in the near term, but says the worries escalate as the tape weakens.
 
@@ -63,7 +57,7 @@ At a time when markets would prefer calm, Hunter says the Fed has chosen to keep
 - The Fed remains backward-looking and data-dependent, reacting to supply-side inflation drivers that are already behind us.
 - Gasoline prices have fallen 75 cents or more per gallon since the election, yet that has not shown up in the numbers.
 - "Financial markets have already tightened for you," and with the leverage in the system, further hiking adds risk unnecessarily.
-- He does not believe two or three more hikes are coming, and notes the Fed can simply stop hiking in January — it does not have to ease for markets to be fine.
+- He does not believe two or three more hikes are coming, and notes the Fed can simply stop hiking early next year — it does not have to ease for markets to be fine.
 
 His broader critique is that the Fed has historically stayed too long on the wrong side of the tight cycle, then too long on the easing side, and still does not fully grasp the leads and lags of its own policy. He understands why: after being roundly criticised for calling inflation transitory in 2022, the committee is determined not to react prematurely.
 
@@ -102,7 +96,7 @@ His logic is monetary. A global bust would require more money than 2020 or 2008�
 
 Then, two to three years out, he expects double-digit inflation, and eventually high double digits — mid-teens, high teens, perhaps above 20%. The mechanism is a demand-supply collision:
 
-- Fiscal policy aimed at reshoring, AI build-out and power construction drives demand through the roof.
+- Fiscal policy aimed at reshoring and AI build-out drives demand through the roof.
 - Supply cannot respond: a new greenfield mine can take eight years or more, and decades of underinvestment have shrunk capacity.
 - Price is the only variable left to give.
 
