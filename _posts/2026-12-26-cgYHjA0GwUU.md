@@ -15,7 +15,7 @@ model: "qwen4-35b-a3b-ud-q4_k_xl"
 
 "My name is David Scott Patterson. What I am about to tell you will sound impossible. Most people reject it outright."
 
-That is how Patterson opens his documentary, and it is an unusually honest opening. He is not presenting a peer-reviewed forecast or a venture-capital thesis. He is presenting a theory he has spent four decades building — one he openly acknowledges no one agrees with him on in full — and then attaching dates to every claim so that time can judge it.
+That is how Patterson — the film's subject and presenter — opens the documentary directed by Christian Eaves, and it is an unusually honest opening. He is not presenting a peer-reviewed forecast or a venture-capital thesis. He is presenting a theory he has spent four decades building — one he openly acknowledges no one agrees with him on in full — and then attaching dates to every claim so that time can judge it.
 
 The core assertion is simple and enormous: **by the end of 2026, computers will achieve artificial general intelligence; by 2030, no one will have a job; and after that, history as we know it ends.**
 
