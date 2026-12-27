@@ -3,7 +3,7 @@ layout: post
 title: "2027: Civil Unrest, International War, Food Shortages"
 date: 2026-12-27
 category: finance
-excerpt: "As 2026 draws to a close, economist Martin Armstrong joins Maria to review the year's developments and lay out what he sees as the decisive chapters ahead. His forecast for 2027 is blunt: **food short..."
+excerpt: "As 2026 draws to a close, economist Martin Armstrong joins Maria to review the year's developments and lay out what he sees as the decisive chapters ahead. His forecast for 2027 is blunt: food shortages spreading worldwide, civil unrest igniting in multiple countries, and international war becoming a certainty, with the first quarter of next year the critical window."
 word_count: 1929
 video_url: "FqjciRb-YDg"
 original_title: "2027: Civil Unrest, WW3, Recession, Food Shortages ft. Martin Armstrong"
@@ -11,7 +11,7 @@ channel_name: "Zeee Media"
 transcription_time: 52.8s
 model: "qwen4-35b-a3b-ud-q4_k_xl"
 ---
-### Martin Armstrong warns that the first quarter of next year is when everything "comes to a head" — and outlines why preparation starts now
+### Martin Armstrong warns that the first quarter of next year is when everything comes to a head — and outlines why preparation starts now
 
 As 2026 draws to a close, economist Martin Armstrong joins Maria to review the year's developments and lay out what he sees as the decisive chapters ahead. His forecast for 2027 is blunt: **food shortages spreading worldwide, civil unrest igniting in multiple countries, and international war becoming a certainty** — with the first quarter of next year the critical window.
 
@@ -27,7 +27,7 @@ The political timing matters. Armstrong points to what he calls a revolution bre
 
 He also raises the question of Christine Lagarde's reported move to head the World Economic Forum, suggesting the current French government is positioning itself to select the next ECB president before any Le Pen administration could.
 
-When asked about the host's observation that the announced 3,000 euro holding caps look like pre-set limits for a future transition to fully programmable currency, Armstrong agrees the reassurances deserve scepticism. He notes that Europe historically cancels its currency — old British notes, cancelled Indian rupee notes — and argues that despite Lagarde's promises, the old paper and plastic euros will not circulate indefinitely alongside the new ones.
+The announced 3,000 euro holding cap drew scepticism on air: it looks like a pre-set limit for a future transition to fully programmable currency — a progressive switch that slowly phases out the ability to use anything else. Armstrong notes that Europe historically cancels its currency — old British pounds, cancelled Indian rupee notes — and argues that despite Lagarde's promises, the old paper and plastic euros will not circulate indefinitely alongside the new ones.
 
 > "Although she's saying right now the old ones will still circulate with the new ones, that has never happened in European history. I wouldn't trust that."
 
@@ -49,7 +49,7 @@ Zelensky's campaign against Russian refineries has forced Russia — previously 
 
 The food consequences ripple outward: the Middle East sourced roughly 80% of its food from Russia, and Iran 100%.
 
-Armstrong's own computer model, he reports, is clearly signalling a **building food shortage**, worldwide in nature. War brings rationing — a reminder of WWII victory gardens — and if Europe fights, farmers cannot plant. The shortfall would fall on the United States, the traditional food supplier and arms dealer of the world's 20th century conflicts, driving prices higher.
+Armstrong's own computer model, he reports, is clearly signalling a **building food shortage**, worldwide in nature. War brings rationing — a reminder of WWII victory gardens — and if Europe fights, it cannot produce its own food. The shortfall would fall on the United States, the traditional food supplier and arms dealer of the world's 20th century conflicts, driving prices higher.
 
 He also revisits the Strait of Hormuz, arguing Iran understood that closing it would not bring the US to its knees as it did in the 1970s. The real damage was economic: Gulf states, saddled with enormous debt after oil fell to $6.50 during the pandemic, could no longer sell oil and therefore could not service debts owed largely to London.
 
@@ -85,7 +85,7 @@ Armstrong identifies **Europe as the real risk**, and warns China and North Kore
 
 He credits the removal of Susie Wiles — described by associates as "the queen of the swamp" — as a major step forward, after which Trump met with both Putin and Xi, outraging European capitals.
 
-His own advice: get out of Europe. "Once Europe starts, my concern is we stay the hell out. Otherwise you're going to have nukes pointed at the United States."
+His advice for the United States: stay out. "Once Europe starts, my concern is we stay the hell out. Otherwise you're going to have nukes pointed at the United States."
 
 On the Middle East, Armstrong's model "doesn't show that this is over." He criticises Netanyahu's recurring strategy — "kill the leader and you win" — which he says has never worked, whether against Hamas, Hezbollah or Iran, and notes there is never a Plan B. Tony Blair's apology over Iraq, he reminds viewers, is still on YouTube.
 
@@ -120,7 +120,7 @@ Asked what people should actually do, Armstrong's recommendations were practical
 - **Stockpile food** — he keeps roughly two years, because war breaks supply chains. Even a refrigerator order was delayed for months because the chips came from Thailand.
 - **Hold cash** — "when the power grid goes down, not even a credit card works."
 - **Backup power and backup communications** — the host adds growing your own food and diversifying beyond "digits on your bank manager's screen."
-- **Own real currency** — gold and silver, kept somewhere they cannot easily find.
+- **Own real currency** — consider real currencies like gold and silver.
 
 Armstrong is openly sceptical of digital currency's longevity and notes his own refrigerator is not connected to the internet.
 
