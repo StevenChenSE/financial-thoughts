@@ -3,7 +3,7 @@ layout: post
 title: "Peter Grandich: Capital Preservation Over Appreciation"
 date: 2026-12-28
 category: finance
-excerpt: "Peter Grandich, founder of Peter Grandich and Company and author of *Confessions of a Wall Street Whiz Kid*, returns to the show as he does every year around Christmas. With 43 years in and around the..."
+excerpt: "Peter Grandich, founder of Peter Grandich and Company and author of Confessions of a Wall Street Whiz Kid, returns to the show as he does every year around Christmas. With 43 years in and around the financial markets — including an early call on the 1987 crash — he offers a blunt assessment of where investors stand today and what a realistic 2027 outlook looks like."
 word_count: 2893
 video_url: "MLJhTD5prQk"
 original_title: "Peter Grandich: Capital Preservation Over Appreciation — Why I've Never Seen This Degree of Concern"
