@@ -3,7 +3,7 @@ layout: post
 title: "Why Laurent Lequeu Believes the Euro Could Vanish by 2029"
 date: 2026-12-29
 category: finance
-excerpt: "Most commentary on the coming monetary upheaval starts — and ends — with the United States: the size of the US debt, the erosion of the dollar's reserve-currency privilege, the possibility of a global..."
+excerpt: "Laurent Lequeu argues Europe could be the first domino to fall in the next currency crisis — why the dollar and gold could rally together in 2027, and what a Banana Republic portfolio looks like."
 word_count: 2050
 video_url: "RDWWavHOWy0"
 original_title: "Euro Gone by 2029? April 2027 Could Trigger the Currency Reset | Laurent Lequeu & Michelle Makori"
