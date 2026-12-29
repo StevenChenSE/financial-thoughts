@@ -3,7 +3,7 @@ layout: post
 title: "Eric Yeung: $13.5T Treasury Rollover, Silver Floors & China"
 date: 2026-12-29
 category: finance
-excerpt: "**Guest:** Eric Yeung, known on X and Substack as King Kong 9888"
+excerpt: "Eric Yeung (King Kong 9888) argues the $13.5 trillion Treasury rollover over the next year is the central force driving markets, squeezing liquidity for gold, silver and every asset class."
 word_count: 2271
 video_url: "EzMvyyIWlHQ"
 original_title: "Eric Yeung: China is BETTERING THE USA & LONDON"
