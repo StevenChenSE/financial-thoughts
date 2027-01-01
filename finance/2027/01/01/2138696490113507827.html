@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Martin Armstrong on Cuba, Iran and the Debt Crisis Ahead</title>
+  <meta name="description" content="Martin Armstrong tells Tom Bodrovics that the world's wars are brush fires driven by economics, that Iran already won by surviving, that 60 years of sanctions never worked, and that the sovereign-debt crisis will fracture Europe first - while the dollar stays the reserve currency because the US never cancels it.">
+  <link rel="icon" type="image/svg+xml" href="/financial-thoughts/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #fafbfc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f0f2f5;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-tertiary: #94a3b8;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-light: #eff6ff;
+      --accent-glow: rgba(37, 99, 235, 0.15);
+      --border: #e2e8f0;
+      --border-hover: #cbd5e1;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --header-bg: rgba(255, 255, 255, 0.8);
+      --header-border: rgba(226, 232, 240, 0.6);
+      --footer-bg: #0f172a;
+      --footer-text: #94a3b8;
+      --code-bg: #f1f5f9;
+      --gradient-hero: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #1e40af 100%);
+      --gradient-accent: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      --category-finance: #2563eb;
+      --category-finance-bg: #eff6ff;
+      --category-investing: #059669;
+      --category-investing-bg: #ecfdf5;
+      --category-economy: #d97706;
+      --category-economy-bg: #fffbeb;
+      --category-crypto: #7c3aed;
+      --category-crypto-bg: #f5f3ff;
+      --category-default: #64748b;
+      --category-default-bg: #f1f5f9;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #0b1120;
+      --bg-secondary: #111827;
+      --bg-tertiary: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-tertiary: #64748b;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --accent-light: #1e3a5f;
+      --accent-glow: rgba(59, 130, 246, 0.2);
+      --border: #1e293b;
+      --border-hover: #334155;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+      --header-bg: rgba(11, 17, 32, 0.85);
+      --header-border: rgba(30, 41, 59, 0.6);
+      --footer-bg: #050a15;
+      --footer-text: #64748b;
+      --code-bg: #1e293b;
+      --gradient-hero: linear-gradient(135deg, #050a15 0%, #0f172a 50%, #1e293b 100%);
+      --category-finance-bg: #1e3a5f;
+      --category-investing-bg: #064e3b;
+      --category-economy-bg: #78350f;
+      --category-crypto-bg: #4c1d95;
+      --category-default-bg: #1e293b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-primary); }
+    ::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--text-tertiary); }
+
+    /* ── Reading Progress Bar ── */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: var(--gradient-accent);
+      z-index: 1000;
+      transition: width 0.1s ease;
+    }
+
+    /* ── Header ── */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--header-bg);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--header-border);
+      transition: all 0.3s ease;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--gradient-accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 16px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .nav { display: flex; align-items: center; gap: 8px; }
+
+    .nav-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+      background: var(--bg-tertiary);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .theme-toggle {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+      margin-left: 8px;
+    }
+
+    .theme-toggle:hover {
+      background: var(--border);
+      color: var(--text-primary);
+      transform: scale(1.05);
+    }
+
+    /* ── Main Content ── */
+    .main-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+
+    /* ── Hero Section ── */
+    .hero-section {
+      background: var(--gradient-hero);
+      border-radius: var(--radius-xl);
+      padding: 64px 48px;
+      margin-bottom: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.3) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.2) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: #34d399;
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+    }
+
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-stat-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero-stat-label {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.5);
+      font-weight: 500;
+    }
+
+    /* ── Section Header ── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .section-filter {
+      display: flex;
+      gap: 6px;
+    }
+
+    .filter-btn {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* ── Article Grid ── */
+    .article-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .article-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .article-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-accent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .article-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-2px);
+    }
+
+    .article-card:hover::before {
+      opacity: 1;
+    }
+
+    .article-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .article-category {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .category-finance { color: var(--category-finance); background: var(--category-finance-bg); }
+    .category-investing { color: var(--category-investing); background: var(--category-investing-bg); }
+    .category-economy { color: var(--category-economy); background: var(--category-economy-bg); }
+    .category-crypto { color: var(--category-crypto); background: var(--category-crypto-bg); }
+    .category-default { color: var(--category-default); background: var(--category-default-bg); }
+
+    .article-video-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--text-tertiary);
+      font-weight: 500;
+    }
+
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-excerpt {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 18px;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ── Featured Article ── */
+    .featured-card {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      padding: 32px;
+    }
+
+    .featured-card .article-title {
+      font-size: 26px;
+      -webkit-line-clamp: 4;
+    }
+
+    .featured-card .article-excerpt {
+      -webkit-line-clamp: 4;
+    }
+
+    .featured-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    /* ── Pagination ── */
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap; /* safety net: wrap instead of overflowing (2026-12-12) */
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .page-ellipsis {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 40px;
+      color: var(--text-tertiary);
+      font-size: 14px;
+      letter-spacing: 2px;
+      user-select: none;
+    }
+
+    .page-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      height: 40px;
+      padding: 0 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .page-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .page-link.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .page-link.nav-link-btn {
+      font-weight: 600;
+    }
+
+    /* ── Article Detail ── */
+    .article-detail {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 0;
+      margin-bottom: 24px;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    .article-actions { display: flex; justify-content: flex-end; margin: 4px 0 10px; }
+    .copy-article-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .copy-article-btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+    .copy-article-btn.copied { color: #16a34a; border-color: #16a34a; background: #f0fdf4; }
+    .copy-article-btn.failed { color: #dc2626; border-color: #dc2626; background: #fef2f2; }
+
+    .article-header {
+      margin-bottom: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-header .article-category {
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .article-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+    }
+
+    .article-header-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--text-tertiary);
+    }
+
+    .meta-separator {
+      width: 4px;
+      height: 4px;
+      background: var(--text-tertiary);
+      border-radius: 50%;
+    }
+
+    /* ── Video Link Card ── */
+    .video-link-card {
+      background: var(--accent-light);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: all 0.2s ease;
+    }
+
+    .video-link-card:hover {
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .video-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .video-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: #fff;
+    }
+
+    .video-info { flex: 1; }
+
+    .video-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .video-link:hover { text-decoration: underline; }
+
+    .video-meta {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* ── Content / Markdown ── */
+    .article-content {
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--text-primary);
+    }
+
+    .article-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      margin: 48px 0 20px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .article-content h3 {
+      font-size: 22px;
+      font-weight: 600;
+      margin: 36px 0 16px;
+      color: var(--text-primary);
+    }
+
+    .article-content p { margin-bottom: 20px; }
+
+    .article-content a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .article-content a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .article-content strong { font-weight: 600; }
+
+    .article-content ul, .article-content ol {
+      margin-bottom: 20px;
+      padding-left: 24px;
+    }
+
+    .article-content li { margin-bottom: 8px; }
+
+    .article-content blockquote {
+      border-left: 4px solid var(--accent);
+      padding: 16px 24px;
+      margin: 24px 0;
+      background: var(--bg-tertiary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .article-content code {
+      background: var(--code-bg);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+    }
+
+    .article-content pre {
+      background: var(--code-bg);
+      padding: 20px;
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+
+    .article-content pre code {
+      background: none;
+      padding: 0;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      border-radius: var(--radius-md);
+      margin: 24px 0;
+    }
+
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid var(--border);
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    .article-content th {
+      background: var(--bg-tertiary);
+      font-weight: 600;
+    }
+
+    .article-content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: var(--footer-bg);
+      padding: 48px 24px;
+      margin-top: 80px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .footer-copy {
+      font-size: 14px;
+      color: var(--footer-text);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-links a {
+      color: var(--footer-text);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover { color: #fff; }
+
+    /* ── Animations ── */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-in {
+      animation: fadeInUp 0.5s ease forwards;
+    }
+
+    .article-card { animation: fadeInUp 0.5s ease forwards; }
+    .article-card:nth-child(1) { animation-delay: 0.05s; }
+    .article-card:nth-child(2) { animation-delay: 0.1s; }
+    .article-card:nth-child(3) { animation-delay: 0.15s; }
+    .article-card:nth-child(4) { animation-delay: 0.2s; }
+    .article-card:nth-child(5) { animation-delay: 0.25s; }
+    .article-card:nth-child(6) { animation-delay: 0.3s; }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .header-inner { padding: 0 16px; height: 56px; }
+      .logo-text { font-size: 17px; }
+      .nav-link { padding: 6px 10px; font-size: 13px; }
+      .main-content { padding: 20px 16px 48px; }
+      .hero-section { padding: 40px 24px; border-radius: var(--radius-lg); }
+      .hero-title { font-size: 32px; }
+      .hero-subtitle { font-size: 16px; }
+      .hero-stats { gap: 24px; }
+      .hero-stat-value { font-size: 24px; }
+      .article-grid { grid-template-columns: 1fr; gap: 16px; }
+      .featured-card { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+      .featured-card .article-title { font-size: 22px; }
+      .section-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .section-title { font-size: 24px; }
+      .article-header h1 { font-size: 28px; }
+      .article-content { font-size: 16px; }
+      .article-content h2 { font-size: 24px; }
+      .footer-inner { flex-direction: column; gap: 24px; text-align: center; }
+      .video-link-card { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats { flex-direction: column; gap: 16px; }
+      .section-filter { flex-wrap: wrap; }
+      .article-header-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .meta-separator { display: none; }
+      .pagination { gap: 6px; }
+      .page-link { min-width: 36px; height: 36px; padding: 0 10px; font-size: 13px; }
+      .page-ellipsis { height: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="/financial-thoughts/" class="logo">
+        <div class="logo-icon">F</div>
+        <span class="logo-text">Financial Thoughts</span>
+      </a>
+      <nav class="nav">
+        <a href="/financial-thoughts/" class="nav-link">Home</a>
+        <a href="/financial-thoughts/#articles" class="nav-link">Articles</a>
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <article class="article-detail">
+  <a href="/financial-thoughts/" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    Back to Articles
+  </a>
+
+  <div class="article-header">
+    
+    <span class="article-category category-finance">finance</span>
+    <h1>Martin Armstrong on Cuba, Iran and the Debt Crisis Ahead</h1>
+    <div class="article-header-meta">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: -2px; margin-right: 4px;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        January 01, 2027
+      </span>
+      <span class="meta-separator"></span>
+      
+        <span>3723 words</span>
+        <span class="meta-separator"></span>
+      
+      
+      
+        <span>The Competent Investor (Tom Bodrovics), with guest Martin Armstrong</span>
+      
+    </div>
+  </div>
+
+  
+  
+  <div class="video-link-card">
+    <div class="video-icon">
+      <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+    </div>
+    <div class="video-info">
+      
+      <a href="https://www.youtube.com/watch?v=vduwGJvToig" target="_blank" class="video-link">
+      
+        Watch Source Video
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+      <div class="video-meta">
+        Martin Armstrong on The Competent Investor with Tom Bodrovics (~1h10m episode, released around New Year 2027 via @competentinv): the brushfire war cycle and Cuba as Trump's bait-and-switch, why Iran already won via reverse regime change and decentralization, 60+ years of failed sanctions, the 8.6-year Economic Confidence Model and the 1960s lesson that no asset is a safe haven, sovereign-debt confiscation history, Europe breaking first, the dollar's never-cancel reserve status, and rapid-fire answers (gold over Bitcoin, a Q1-2027 bottom, metals early next year) · 
+        The Competent Investor (Tom Bodrovics), with guest Martin Armstrong
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="article-actions">
+    <button type="button" id="copy-article-btn" class="copy-article-btn" aria-label="Copy article content to clipboard">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span class="copy-label">Copy article</span>
+    </button>
+  </div>
+
+  <div class="article-content">
+    <p><strong>Martin Armstrong’s central claim in this interview is that the world is entering a sovereign debt crisis that will fracture Europe before anywhere else, while the wars breaking out around the globe are not one conflict but a series of “brush fires” driven by economics rather than ideology.</strong></p>
+
+<p><em>The Competent Investor interview with Martin Armstrong (~1h10m), hosted by Tom Bodrovics, recorded in late December 2026 and released around New Year 2027 via an X post by @competentinv; machine captions with unreliable speaker labels, attribution by content; not investment advice.</em></p>
+
+<hr />
+
+<h2 id="brush-fires-not-one-world-war">Brush Fires, Not One World War</h2>
+
+<p>Bodrovics opened by asking Armstrong why Cuba has suddenly become a focus, and whether it is a symptom of something larger. Armstrong’s answer reframed the entire conversation. What his computer model has been forecasting, he said, is a World War III — but not one war in the sense of the twentieth century. “It’s more like brush fires.”</p>
+
+<p>He listed the flashpoints: the likelihood of China moving into Taiwan, Ukraine, the Middle East, North Korea versus the South, and Japan “suddenly saying we stand by Taiwan.” Crucially, Armstrong did not believe these conflicts are coordinated. “It just seems to be somebody put something in the water,” he said, repeating the line twice with a laugh. What he sees instead is old grudges surfacing simultaneously, and he attributes that to economics rather than politics: “you don’t find war when everybody’s fat and happy.” Turn the economy down, people lose their jobs and their confidence, and frustration builds.</p>
+
+<p>Pressed by Bodrovics on what Washington’s actual objective is — regime change, strategic control, economic access, or containing Russia and China near its borders — Armstrong dismissed those as “the typical analytical views” and suggested something else may be at play. He noted that Trump’s statement justifying the Cuba strikes was “not definitive,” and that observers will learn a great deal if there is a second attack.</p>
+
+<h2 id="cuba-as-a-bait-and-switch-against-the-democrats">Cuba as a Bait-and-Switch Against the Democrats</h2>
+
+<p>Armstrong offered his Cuba reading explicitly as opinion, not model output. The computer, he said, shows the United States in a rising progressive, communistic trend that comes to a head in 2028. Against that backdrop, he found Trump’s decision to leave out Marco Rubio — Cuban-American and historically the administration’s hawk on Cuba — while thanking the military, highly suggestive.</p>
+
+<p>His interpretation: with Democrats taking control on January 4, the strikes are a bait-and-switch. There is no real threat from Cuba, Armstrong argued, and he does not view it as a genuine geopolitical issue. But Democrats, who feel obligated to oppose whatever Trump does, will now be forced to come out in support of Cuba — and Trump can then flip it around and tell voters that they support communism. “I think it’s an interesting Game of Thrones play.”</p>
+
+<p>He added that the computer has registered three straight weeks of “directional changes,” implying conflict and back-and-forth rather than a clean trend. On Democratic strategy, he was blunt: the party tends to be its own worst enemy because it believes the path to the 2028 presidency runs through discrediting Trump on every front. “If he stood up and said, ‘I’m for world peace,’ they would have to come out and say they were for a world war.” He cited the same logic in the Middle East funding fight, where Democrats want to cut funding for the region after the Iran strikes while continuing to send billions to Zelensky.</p>
+
+<p>Armstrong also said the computer previously projected Democrats would take both houses, but now indicates “the Democrats will not win in 28.”</p>
+
+<h2 id="the-wealth-tax-math-and-the-communist-trend-peaking-in-2028">The Wealth Tax Math and the Communist Trend Peaking in 2028</h2>
+
+<p>Bodrovics and Armstrong then walked through the policy platform Armstrong believes Cuba is meant to expose. He cited Representative Alexandria Ocasio-Cortez reframing the American Revolution as a fight against billionaires in England, and rejected it: “no, it was against taxation.” He pointed to Stephen Miller discussing the rising trend of communism in the United States.</p>
+
+<p>On Medicare-for-all, Armstrong argued the cost is unavoidable and large. In the UK, he noted, doctors work for the government; in the US, that is not the case, so the transition is not straightforward. At present levels, he said, the plan “will double the national debt.” He then referenced Bernie Sanders calling for the equivalent of 5% of billionaires’ wealth.</p>
+
+<p>Armstrong’s objection to a wealth tax is arithmetic. Give him $10 million to start a company, he said, and the government wants its 5% before the business does anything at all. Since companies often take three years to break even, an entrepreneur can be down roughly 15% in taxes that have nothing to do with income. That, he argued, is why most European countries abandoned wealth taxes — with Norway the exception, and in Norway, he said, the richest people have simply left. It is also, he argued, why even small business founders there find it impossible to start anything.</p>
+
+<p>He pointed to Mark Zuckerberg leaving California for Florida as an example of the same dynamic, and said the computer’s 2028 date represents the peak of this socialistic, communistic trend. Trump’s Cuba move, in Armstrong’s view, is “a dagger right in the middle of that trend.” He also named Ursula von der Leyen among the European voices already reacting with outrage.</p>
+
+<h2 id="iran-already-won-reverse-regime-change-and-decentralization">Iran Already Won: Reverse Regime Change and Decentralization</h2>
+
+<p>Armstrong said he told a group of visitors from Washington that Iran had already won the conflict, because “all they had to do to win was survive.” Iran did not have to defeat or invade the United States.</p>
+
+<p>He said he had warned weeks earlier that Iran was playing a “reverse regime change”: it would never surrender before the US midterm elections. In his assessment, they succeeded. The consequences, he argued, are now visible. Gulf states have concluded they cannot count on American protection and are “lining up to kiss the ring of the Ayatollah.” Benjamin Netanyahu lost power and, Armstrong said, is still generating unrest trying to return. The net effect, he argued, is that the United States made Iran stronger rather than weaker.</p>
+
+<p>On military structure, Armstrong described what he called decentralization in Iran: command spread across many individuals, each responsible for different missiles and targets, with orders already pre-delegated. Remove the Ayatollah and the next person simply moves up. He said the same logic explains why the decapitation strategy fails — “It has never worked once” — and that Netanyahu sold that theory to Trump on Iran.</p>
+
+<p>Armstrong then said he can tell Bodrovics that “Taiwan has adopted the Iran model,” with orders delegated in advance so that losing a specific individual does not stop the machine. By contrast, he argued most Western governments remain too centralized. If the Speaker of the House, the Vice President and the President were in the same place and all three were removed, he said, the United States would be in disarray, with no clear constitutional answer to who is in charge.</p>
+
+<p>Finally, he said Iran has stopped engaging: they are no longer willing to talk to the United States, and his answer to why is that they have already prevailed — “why should they negotiate now?”</p>
+
+<h2 id="sixty-years-of-sanctions-nobody-ever-tested">Sixty Years of Sanctions Nobody Ever Tested</h2>
+
+<p>Bodrovics asked why governments keep using a policy that has repeatedly failed at its stated goal. Armstrong’s answer was that nobody appears to have run the historical check. “Nobody ever asked the question, has anybody done this before?”</p>
+
+<p>He ran through the record. Cuba sanctions were imposed in 1960 and remain in place today without producing regime change. On Russia, sanctions and removal from SWIFT created BRICS and served as a red flag to every other country: fail to do what the United States wants and you will be cut out of SWIFT. He said Christine Lagarde, when she was at the IMF, was the first to start threatening tax havens — and even the Vatican — and that nothing happened. He recalled that after Russia moved into Crimea, Obama went to SWIFT and asked for the same treatment; SWIFT refused, arguing it should not become a weapon, and the head of SWIFT was replaced. The next man in, Armstrong said, was happy to accommodate.</p>
+
+<p>He also referenced a book he published roughly ten years ago arguing that China would surpass the United States as the world’s next financial capital, noting that the Russia sanctions have not worked.</p>
+
+<p>His conclusion on the whole apparatus: “nobody cares if they work or not. Just makes them feel good.” The theory, he explained, is that sanctions hurt people, and the people rise up and overthrow their government. “Doesn’t work that way.”</p>
+
+<h2 id="war-powers-the-benner-chart-and-the-86-year-confidence-model">War Powers, the Benner Chart and the 8.6-Year Confidence Model</h2>
+
+<p>Bodrovics raised a constitutional point that Armstrong developed at length: Congress has not declared war since World War II. Everything from Vietnam onward has been executive action justified by an “imminent threat” theory. Armstrong said Trump’s claim that he was striking only missiles and drones fits that template — an imminent threat arriving “at some point in the future.” He pointed to the Iran verbiage about a nuke within three weeks as the language needed to avoid Congress, and said the same was done with Iraq.</p>
+
+<p>Bodrovics then introduced the Benner cycle chart, which he had been reading over the holidays. The chart describes 2026 as a cycle high and a time to sell, with a high in 2034 and a panic year in 2035.</p>
+
+<p>Armstrong identified Samuel Benner as a well-known forecaster of the mid-nineteenth century and a farmer, arguing farmers are more attuned to cycles because of crop growing. He said he had not checked the 2026 alignment, but recalled that Benner’s chart was published in the Wall Street Journal in 1933 and that “somebody altered that chart to make it fit to 2032.” He said he has Benner’s book, which he believes carries a first publication date around 1874, and that the original dates are also published on his site.</p>
+
+<p>On Benner and Kondratiev more broadly, Armstrong’s critique was about the underlying data. Both built their cycles on economic data from an era when agriculture was roughly 70% of the economy; cars only began appearing around 1907; even during the Great Depression about 40% of the economy was still agrarian, which he linked to 25% unemployment and the Dust Bowl. By 1980, he said, agriculture was about 3%. He credited Kondratiev with correctly picking the 1974 commodity high but not the broader economic highs, and concluded that those cycles track commodities rather than the whole economy.</p>
+
+<p>What Armstrong stumbled onto himself, he said, was a list of international panics beginning in 1683 — the year the Turks invaded Europe and surrounded Vienna, then the financial capital of the Holy Roman Empire. He found a frequency of 8.6 years and 26 panics, each hitting a different sector: agriculture, the stock market, capital concentrations, commodities. “The common denominator is humanity,” he said, which is why he calls it the confidence model. The frequency, he argued, is correct even though the sector rotates.</p>
+
+<p>He also anchored the model with an interest rate comparison: US call money rates peaked at roughly 200% in 1899 during a cash shortage driven by London, while the 1929 rally saw a peak of only about 6%. The markets were connected, he said, and no politician can fight a global trend at home.</p>
+
+<h2 id="adam-smith-people-not-gold-and-the-1960s-training-ground">Adam Smith, People Not Gold, and the 1960s Training Ground</h2>
+
+<p>Armstrong used the model to argue that the wealth of a nation has nothing to do with gold reserves, pointing to Japan and Germany rising to the top after World War II without gold. He attributed the correct framing to Adam Smith, whose The Wealth of Nations he described as a retort to the French physiocrats, who believed wealth was agriculture — a theory Armstrong said helped launch the empire-building era. Smith’s argument, as Armstrong put it, was that a farmer selling wheat to France returns with gold, but so does a man who makes and sells a saddle. Keynes, he said, disliked Smith’s conclusion and wrote against it because he wanted to manipulate things.</p>
+
+<p>He then described the 1960s as his training ground. In school, he said, economics teaching was essentially Keynes: there is no cycle, it is a random walk, and society can be manipulated as desired. But in the decade’s markets, everything crashed and everything rallied. Collectibles, rare coins and stamps peaked in 1966 and crashed. 1968 brought the first break of the Bretton Woods gold standard, patched over with the two-tier gold market that allowed gold to trade privately in London alongside the official price. In 1970 real estate crashed again, and gold briefly fell below the official $35.</p>
+
+<p>The lesson, he said, was that the instrument did not matter: everything rose and everything fell, so there was no safe haven. He said he hears the same argument made about Bitcoin replacing the dollar. Asked where to put money until 2032, his answer is: “Sorry, there is none.”</p>
+
+<h2 id="somebody-always-knows">Somebody Always Knows</h2>
+
+<p>Armstrong told two client stories to illustrate that the data already contains information the public has not yet absorbed. The first involved the Universal Bank of Lebanon, which asked his firm to build a model in the Lebanese pound using daily prices recorded in a ledger. The computer said the country would fall apart in eight days. Armstrong assumed the data was bad and called the client, who calmly asked which currency the model recommended. He said Swiss franc. Eight days later the civil war began. His conclusion: they were not calling for the forecast — the central bank had already seen the money moving, and they wanted the currency and the timing.</p>
+
+<p>The second was a client who was one of the largest shippers in the Gulf, who called to say Iraq would begin attacking shipping the next day.</p>
+
+<p>Armstrong generalized: “somebody always knows.” He said someone in the White House knew about Cuba, that defense stocks began moving a week before the October 7 Hamas attack, and that the SEC studied who bought puts on airline stocks in the days before 9/11. Insider trading, whatever you call it, is in the data too, he argued.</p>
+
+<p>He returned to 1683 to note that the first entry on his list was itself a war — a major attempt to conquer Europe that created a panic, which is how war is included in the Economic Confidence Model.</p>
+
+<h2 id="sovereign-debt-confiscation-history-and-capital-controls">Sovereign Debt, Confiscation History and Capital Controls</h2>
+
+<p>Bodrovics recalled Armstrong’s earlier line that money moves before tanks, and asked whether capital is shifting from government debt toward private assets. Armstrong said it is already happening, citing a recent London Financial Times article arguing that money is flowing to the United States but not into government debt — into the private sector instead. That, he said, is one reason the stock market has kept making new highs despite a year of crash predictions, and he insisted “it’s not just simply an AI bubble.”</p>
+
+<p>On Keynes, Armstrong argued that governments took only what they wanted. Keynes endorsed deficits to support demand during a depression — a period when, Armstrong noted, the US had a balanced budget — and also recommended lower taxes. Governments kept the deficits and dropped the tax cuts, running deficits forever regardless of conditions. The result, he said, is addiction: “they’re addicted to a drug.” When he tells governments this will not end well, he said the response is “yes, but we’re the government.” His warning stands: “the crash comes when the line at the door to buy the next tranche of debt is not there.”</p>
+
+<p>He then laid out the confiscation record, arguing that people know about gold but not about foreign bonds and stocks being forced over. In Germany in December 1922, he said, a forced loan was imposed to fund reparation payments and then defaulted — “you can buy them on eBay.” His question to investors: if the government confiscated 10% of your account, would you leave the rest there? “You get it the hell out of town.” That, he said, is what started the hyperinflation the very next year. Hitler in 1933 made it illegal for Germans to hold accounts abroad; the Swiss responded months later in 1934 with the secret numbered account. Italy in 1893 could not repay and converted 90-day paper into 10-year paper.</p>
+
+<p>Armstrong said major European clients have been moving gold from Zurich and London to New York and Singapore because capital controls are coming. He argued governments never surrender power willingly, quoting the saying that you can vote your way into socialism but have to shoot your way out. He applied the same logic to NATO, which he said should have been shut down when the Warsaw Pact fell but continues because it cannot advocate peace without justifying its own salaries and pensions — “It’s like a mafia protection game.”</p>
+
+<p>War, he added, is the number one default mechanism: new governments repudiate old debt. He cited the Russian Revolution and the American Revolution, noting that the Constitution promised to honor Continental Congress debts that were never redeemed, which is why Continental currency remains a collector’s item.</p>
+
+<h2 id="europe-breaks-first-currency-cancellation-and-rapid-fire-answers">Europe Breaks First, Currency Cancellation and Rapid-Fire Answers</h2>
+
+<p>Armstrong predicted Europe will break up more easily than anywhere else because its debts were never consolidated — each country still carries its own. “Hell with you, we’re just going to reissue French francs.” Canada will eventually break, and so will the United States; he said the negotiating point for Alberta would be what share of the national debt it assumes. He argued the “51st state” idea was always rhetoric, because Democrats would immediately counter Alberta’s two Senate seats by making Washington DC, Puerto Rico and Guam states — and said Democrats are now asking for exactly that. He also mocked Supreme Court-stuffing proposals of mandatory retirement at 75 after 18 years, noting it would hit 65–70% of Capitol Hill: “only the judges have to leave.”</p>
+
+<p>On Europe’s politics, he said Brussels sees the April French election, AfD in Germany, Spain’s flip to the right and Meloni’s sovereignty demands as a coup, and is responding by trying to expand the EU to 30 members including Montenegro and pitching Canada, all to preserve its own power. Le Pen, he said, will speak only French and reject EU energy models.</p>
+
+<p>On currency, Armstrong said Europe is moving “at light speed” toward CBDCs. One reason the dollar is the reserve currency, he argued, is that the United States has never canceled its currency, while Europe routinely does — a 30-year-old pound note must be exchanged at a bank. He noted that older $10,000, $5,000 and $1,000 bills remain valid after Roosevelt capped notes at $100, that Switzerland canceled the 1,000-franc note, and that in-flight commercials for the new $100 bills stressed “the old ones are still valid.” He said there would probably be a revolution in the United States if Washington tried canceling the currency.</p>
+
+<p>The rapid-fire segment produced short, direct answers. Gold over Bitcoin and Treasuries. Stocks over real estate “cuz they’re movable.” US cash for liquidity in a crisis, but “gold is universal.” The dollar’s biggest vulnerability is sovereign debt plus fear that Democrats will drive inflation. On indicators, Armstrong flipped Bodrovics’s question and proposed the share of the economy accounted for by government cost rather than debt-to-GDP, since GDP is manipulated — with Europe at 52–55% and the United States around 26%, figures he offered with a hedge. Central banks’ biggest mistake is believing rate hikes fight inflation. The most dangerous policy is the debt: “they’re all going to blow up.”</p>
+
+<p>On cycles, he said the ECM supplies the dates, with 2028 a very major year, while capital concentration creates the bubbles — Tokyo in 1989 and 1929. On the next crisis, he said debt and currency are intertwined but debt most likely comes first, collapsing currency confidence. The best-positioned country remains the United States going into the 2032 period, “but the United States will break up,” as will Canada, with the West leaving the East. Japan looks most vulnerable on raw debt, but because the Japanese government buys most of its own debt it is more a monetization issue — “the biggest crisis is going to be Europe.”</p>
+
+<p>On inflation, Armstrong said the misconception is treating it as one source. Central banks act as though it is demand-pull, but raising rates will not bring down oil prices or make it rain. He added currency inflation: if a currency falls 50%, assets rise 50% in international terms, citing Americans buying up everything in the mid-1980s weak-pound period — “I thought it was like a sale at Harrods.”</p>
+
+<p>His most-dismissed prediction was the 1980s call that the Dow would go from 1,000 to 6,000, reflecting a confidence shift from public to private sector; he said he was later blamed for the takeover boom, having advised buyers like Alan Bond, whose profits funded Bond University in Australia. He noted the actual 1929 low was not reached until 1977. Asked about predictions he has changed, he said no — “the predictions really come from the computer rather than me personally.” The wild card always comes from outside, he added, noting that World War I and II made the United States the financial capital, and no politician ever stood up and promised to make the dollar the reserve currency.</p>
+
+<p>Closing, Armstrong said that starting over today his first dollar would certainly not go into government debt, and that he would be looking at metals early next year. The computer, he said, correctly indicated markets would fall for about a year and “may bottom in the first quarter of 27,” with a panic cycle flagged for the first week of January and the first quarter of next year requiring close attention. With Democrats perceived as inflationary, geopolitics involving Europe, Russia and the Middle East, and Iran refusing to negotiate, he called it a tough question with too many moving parts. “We’re just going for the ride at this point.”</p>
+
+<p>Armstrong’s work is available at armstrongeconomics.com and on X as @armstrongecon. He ended with a parting remark to Bodrovics: “you will separate one of these days, I’m telling you.”</p>
+
+<hr />
+<p><em>Article generated using qwen4-35b-a3b-ud-q4_k_xl (asrock backend)</em></p>
+
+  </div>
+</article>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy-article-btn');
+    if (!btn) return;
+    var label = btn.querySelector('.copy-label');
+    var original = label.textContent;
+    function done(ok) {
+      label.textContent = ok ? 'Copied!' : 'Copy failed';
+      btn.classList.toggle('copied', ok);
+      btn.classList.toggle('failed', !ok);
+      setTimeout(function () {
+        label.textContent = original;
+        btn.classList.remove('copied', 'failed');
+      }, 1800);
+    }
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    btn.addEventListener('click', function () {
+      var el = document.querySelector('.article-content');
+      var text = el ? el.innerText.trim() : '';
+      if (!text) { done(false); return; }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(text); });
+      } else {
+        fallback(text);
+      }
+    });
+  })();
+</script>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Financial Thoughts</span>
+        <span class="footer-copy">© 2026 Financial Thoughts. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="/financial-thoughts/">Home</a>
+        <a href="/financial-thoughts/#articles">Articles</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme management
+    function getTheme() {
+      return localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      const icon = document.getElementById('themeIcon');
+      if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+      localStorage.setItem('theme', theme);
+    }
+
+    function toggleTheme() {
+      applyTheme(getTheme() === 'dark' ? 'light' : 'dark');
+    }
+
+    applyTheme(getTheme());
+
+    // Reading progress bar
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('progressBar');
+      if (!bar) return;
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      bar.style.width = progress + '%';
+    });
+  </script>
+</body>
+</html>
