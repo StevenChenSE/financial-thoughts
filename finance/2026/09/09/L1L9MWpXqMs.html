@@ -594,6 +594,27 @@
 
     .back-link:hover { color: var(--accent); }
 
+    .article-actions { display: flex; justify-content: flex-end; margin: 4px 0 10px; }
+    .copy-article-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .copy-article-btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+    .copy-article-btn.copied { color: #16a34a; border-color: #16a34a; background: #f0fdf4; }
+    .copy-article-btn.failed { color: #dc2626; border-color: #dc2626; background: #fef2f2; }
+
     .article-header {
       margin-bottom: 32px;
       padding-bottom: 32px;
@@ -959,6 +980,13 @@
   </div>
   
 
+  <div class="article-actions">
+    <button type="button" id="copy-article-btn" class="copy-article-btn" aria-label="Copy article content to clipboard">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span class="copy-label">Copy article</span>
+    </button>
+  </div>
+
   <div class="article-content">
     <h2 id="introduction">Introduction</h2>
 <p>In a candid and urgent discussion, financial analysts Alasdair Macleod and Simon Hunt detail what they describe as an “unthinkable” convergence of geopolitical and financial disasters. The conversation centers on the escalating conflict in the Middle East, the structural unsustainability of global debt, and the rapid loss of faith in the US dollar. Both analysts warn that the current market environment is not a temporary correction but the beginning of a multi-year crisis that will fundamentally reshape the global economic order.</p>
@@ -1000,6 +1028,47 @@
 
   </div>
 </article>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy-article-btn');
+    if (!btn) return;
+    var label = btn.querySelector('.copy-label');
+    var original = label.textContent;
+    function done(ok) {
+      label.textContent = ok ? 'Copied!' : 'Copy failed';
+      btn.classList.toggle('copied', ok);
+      btn.classList.toggle('failed', !ok);
+      setTimeout(function () {
+        label.textContent = original;
+        btn.classList.remove('copied', 'failed');
+      }, 1800);
+    }
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    btn.addEventListener('click', function () {
+      var el = document.querySelector('.article-content');
+      var text = el ? el.innerText.trim() : '';
+      if (!text) { done(false); return; }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(text); });
+      } else {
+        fallback(text);
+      }
+    });
+  })();
+</script>
 
   </main>
 
