@@ -55,7 +55,55 @@ layout: default
   </div>
   {% endif %}
 
+  <div class="article-actions">
+    <button type="button" id="copy-article-btn" class="copy-article-btn" aria-label="Copy article content to clipboard">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span class="copy-label">Copy article</span>
+    </button>
+  </div>
+
   <div class="article-content">
     {{ content }}
   </div>
 </article>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy-article-btn');
+    if (!btn) return;
+    var label = btn.querySelector('.copy-label');
+    var original = label.textContent;
+    function done(ok) {
+      label.textContent = ok ? 'Copied!' : 'Copy failed';
+      btn.classList.toggle('copied', ok);
+      btn.classList.toggle('failed', !ok);
+      setTimeout(function () {
+        label.textContent = original;
+        btn.classList.remove('copied', 'failed');
+      }, 1800);
+    }
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    btn.addEventListener('click', function () {
+      var el = document.querySelector('.article-content');
+      var text = el ? el.innerText.trim() : '';
+      if (!text) { done(false); return; }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(text); });
+      } else {
+        fallback(text);
+      }
+    });
+  })();
+</script>
