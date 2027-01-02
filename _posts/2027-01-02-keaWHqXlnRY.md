@@ -3,19 +3,17 @@ layout: post
 title: "More War, More Inflation: Celente's Unhappy New Year"
 date: 2027-01-02
 category: finance
-excerpt: "'It's a waste of a stupid line. Happy New Year. Like that's going to change everything,' Gerald Celente opened his December 31, 2026 broadcast. 'This is how they brainwash you. Happy New Year. What's ..."
-word_count: 1358
+excerpt: "Gerald Celente's December 31 broadcast: no Santa rally, a 15% copper tariff, oil near $90 after tanker strikes in Hormuz, and stagflation spreading from Brazil to the US."
+word_count: 1366
 video_url: "keaWHqXlnRY"
 original_title: "Unhappy New Year... More War, More Inflation, World Going Bust"
 channel_name: "Gerald Celente"
 transcription_time: 47.1s
 model: "qwen4-35b-a3b-ud-q4_k_xl"
 ---
-### Trends Research Institute founder Gerald Celente on the markets, the Hormuz crisis, gold at the highs and why "Happy New Year" is the biggest con of them all
-
 ## Introduction
 
-"It's a waste of a stupid line. Happy New Year. Like that's going to change everything," Gerald Celente opened his December 31, 2026 broadcast. "This is how they brainwash you. Happy New Year. What's so happy about it? Another year going after another year. And it's up to the people to do something."
+"What a waste of a stupid line. Happy New Year. Like that's going to change everything," Gerald Celente, founder of the Trends Research Institute, opened his December 31, 2026 broadcast. "This is how they brainwash you. Happy New Year. What's so happy about it? Another year going after another year. And it's up to the people to do something."
 
 He quoted the founding father Samuel Adams: "It does not take a majority to prevail, but rather an irate, tireless minority, keen on setting brushfires of freedom in the minds of men and women."
 
@@ -40,9 +38,9 @@ On top of that, Trump announced a **15% tariff on refined copper**, and copper p
 Oil was the story of the day, up about 6% after *The New York Times* reported that the White House was weighing major strikes on Iran. Iran's foreign minister said the country was "ready for war."
 
 - **Brent crude:** up $6 a barrel to roughly **$90**
-- **A year earlier (December 31, 2025):** $61.35
+- **A year earlier (December 31, 2025):** $61.35 — very nearly a 50% jump in a year
 
-"That's a 50% jump in a year," Celente said. "Iran has never been a threat to us and they don't have nuclear weapons."
+"Iran's no threat to us. Never have been, and they don't have nuclear weapons," Celente said.
 
 He pointed to the contradiction in the messaging: Trump claimed the U.S. has "total control" of the Strait of Hormuz and that the conflict was in its "final period." Days later, Trump said he could restart major strikes against Iran "in coming days."
 
@@ -68,7 +66,7 @@ On the metals outlook, he cited a *Financial Times* piece on an expected gold re
 
 Celente's core theme for 2027 is **stagflation** — rising inflation meeting a slowing economy.
 
-**China:** Chinese stocks suffered their worst year since the pandemic era, with a pullback in tech and performance worse than 2008. Celente argued the damage traces back to the zero-COVID lockdowns that began on the Lunar New Year, calling it a "controlledemic" — a pandemic declared on March 11, 2020, when fewer than 5,000 of 8 billion people had died. Today, he said, China's only growth engine is exports.
+**China:** Chinese stocks suffered their worst year since the pandemic era, with a pullback in tech that Celente said was being called the worst performance since 2008. Celente argued the damage traces back to the zero-COVID lockdowns that began on the Lunar New Year, calling it a "controlledemic" — a pandemic declared on March 11, 2020, when fewer than 5,000 of 8 billion people had died. Today, he said, China's only growth engine is exports.
 
 **Brazil:** Corporate defaults hit a decade high. The interest rate stands at **13.75%**. "High interest rates are the villains," said Marcio Guerrera, head of economies at the National Confederation of Industry. Celente's verdict: "The higher interest rates go, the deeper the economy falls."
 
@@ -78,21 +76,21 @@ Celente's core theme for 2027 is **stagflation** — rising inflation meeting a 
 
 The concentration of economic power continues. Just **five U.S. tech companies** are expected to rack up a record **$1.2 trillion in capital spending** next year, driven by the AI revolution — which is also pushing annual global M&A activity above **$5 trillion**.
 
-"The bigs are getting bigger, a few are running the show, and the rest of us are just plantation workers in Serfdom 2.0," Celente said.
+"The bigs are getting bigger, a few are running the show, and the rest of us are just plantation workers," Celente said — the automatic captions garble the closing term of that line beyond recovery.
 
 ## Debt, Housing and Cuba
 
 **U.S. debt:** Citing a *Financial Times* report, Celente referenced Senator Ron Johnson's warning that the U.S. debt balloon is heading toward **$41 trillion**, with interest rate payments above **$16 trillion** over the next decade — and that the crisis may be the only thing that forces fiscal reform.
 
-**Housing:** Home price growth eased in October but prices remain very high overall. Celente does not see a crash: "Fewer and fewer people are going to be buying, but fewer and fewer are going to be selling."
+**Housing:** Home price growth eased in October but prices remain very high overall. Celente does not see a crash: "Less and less people are going to be buying, but fewer and fewer people are going to be selling."
 
-**Cuba:** *The New York Times* reported that bread lines have stretched for months in Cuba, which is in the worst crisis in nearly 70 years. A U.S. military strike outside Havana came on top of a fuel blockade. "Cowardly aggression compounded by a fuel blockade and the collective punishment we inflict," the Cuban president said. Cuba has pledged not to kneel before empire, and Trump said further military action is on the table if Havana doesn't make the reforms Washington demands. "Who the hell are we to tell them what to do?"
+**Cuba:** *The New York Times* reported that bread lines have stretched for months in Cuba, which is in the worst crisis in nearly 70 years. A U.S. military strike outside Havana came on top of a fuel blockade. "This cowardly aggression compounded by fuel blockade and the collective punishment that inflict immense suffering, death and deprivation upon Cuban families will never shake our resolve to defend the homeland," the Cuban president said. Cuba has pledged not to kneel before empire, and Trump said further military action is on the table if Havana doesn't make the reforms Washington demands. "Who the hell are we to tell them what to do?"
 
 **Congress:** Democrats have few options to stop Trump, another *Financial Times* piece noted. While Congress holds the power to declare and fund war, there is no fast or sure way for legislators to force his hand without a veto-proof supermajority with Republican support.
 
 ## Israel's Internal Crisis
 
-Celente closed the geopolitical roundup with unrest in Israel, described as Netanyahu's "infatada" giving new chief Eisenkot his first domestic crisis. Right-wing protesters against the government have turned violent, with gangs of marauding youths hunting for Arab citizens — Palestinians make up about a fifth of the country's 10 million people.
+Celente closed the geopolitical roundup with unrest in Israel, described as Netanyahu's "infatada" giving Eisenkot his first domestic crisis. Right-wing protesters against the government have turned violent, with gangs of marauding youths hunting for Arab citizens — Palestinians make up about a fifth of the country's 10 million people.
 
 Analysts have drawn parallels to the atmosphere leading to the 1995 assassination of Yitzhak Rabin by a Jewish extremist opposed to the peace talks, with Netanyahu then leading the opposition, the *Financial Times* reported.
 
@@ -105,6 +103,8 @@ The takeaway from the broadcast was that 2027 opens with more war, more inflatio
 "Only buy the facts," Celente said. "It's up to you to do something. You want a happy New Year? Make it happy. Do something, in the highest spirit, to change things. Put your money where your mouth is."
 
 He closed with his usual sign-off: "Peace and love... how dare you. Felice Anno Nuovo."
+
+*Source: [Gerald Celente's announcement tweet](https://x.com/geraldcelente/status/2138743385502667119), 2026-12-31.*
 
 ---
 *Article generated using qwen4-35b-a3b-ud-q4_k_xl (asrock backend)*
