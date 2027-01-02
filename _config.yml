@@ -1,11 +1,15 @@
 title: Financial Thoughts
 description: Insights and perspectives on personal finance
 baseurl: /financial-thoughts
-url: https://yourusername.github.io
+url: https://stevenchense.github.io
 timezone: Asia/Shanghai
 
 plugins:
   - jekyll-paginate
+  - jekyll-feed
+
+feed:
+  posts_limit: 50
 
 paginate: 20
 paginate_path: "/page:num/"
