@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>付鹏2026年度总结：五条穿越周期的投资教训</title>
+  <meta name="description" content="付鹏以经历数轮周期的资深视角，复盘 2026 年的五条投资教训：毛利率、重资产周期、自由现金流、金融手段与三条曲线。">
+  <link rel="icon" type="image/svg+xml" href="/financial-thoughts/favicon.svg">
+  <link type="application/atom+xml" rel="alternate" href="https://stevenchense.github.io/financial-thoughts/feed.xml" title="Financial Thoughts" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #fafbfc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f0f2f5;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-tertiary: #94a3b8;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-light: #eff6ff;
+      --accent-glow: rgba(37, 99, 235, 0.15);
+      --border: #e2e8f0;
+      --border-hover: #cbd5e1;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --header-bg: rgba(255, 255, 255, 0.8);
+      --header-border: rgba(226, 232, 240, 0.6);
+      --footer-bg: #0f172a;
+      --footer-text: #94a3b8;
+      --code-bg: #f1f5f9;
+      --gradient-hero: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #1e40af 100%);
+      --gradient-accent: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      --category-finance: #2563eb;
+      --category-finance-bg: #eff6ff;
+      --category-investing: #059669;
+      --category-investing-bg: #ecfdf5;
+      --category-economy: #d97706;
+      --category-economy-bg: #fffbeb;
+      --category-crypto: #7c3aed;
+      --category-crypto-bg: #f5f3ff;
+      --category-default: #64748b;
+      --category-default-bg: #f1f5f9;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #0b1120;
+      --bg-secondary: #111827;
+      --bg-tertiary: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-tertiary: #64748b;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --accent-light: #1e3a5f;
+      --accent-glow: rgba(59, 130, 246, 0.2);
+      --border: #1e293b;
+      --border-hover: #334155;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+      --header-bg: rgba(11, 17, 32, 0.85);
+      --header-border: rgba(30, 41, 59, 0.6);
+      --footer-bg: #050a15;
+      --footer-text: #64748b;
+      --code-bg: #1e293b;
+      --gradient-hero: linear-gradient(135deg, #050a15 0%, #0f172a 50%, #1e293b 100%);
+      --category-finance-bg: #1e3a5f;
+      --category-investing-bg: #064e3b;
+      --category-economy-bg: #78350f;
+      --category-crypto-bg: #4c1d95;
+      --category-default-bg: #1e293b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-primary); }
+    ::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--text-tertiary); }
+
+    /* ── Reading Progress Bar ── */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: var(--gradient-accent);
+      z-index: 1000;
+      transition: width 0.1s ease;
+    }
+
+    /* ── Header ── */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--header-bg);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--header-border);
+      transition: all 0.3s ease;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--gradient-accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 16px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .nav { display: flex; align-items: center; gap: 8px; }
+
+    .nav-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+      background: var(--bg-tertiary);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .theme-toggle {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+      margin-left: 8px;
+    }
+
+    .theme-toggle:hover {
+      background: var(--border);
+      color: var(--text-primary);
+      transform: scale(1.05);
+    }
+
+    .nav-icon-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      margin-left: 8px;
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .nav-icon-btn:hover {
+      color: var(--text-primary);
+      background: var(--border);
+      transform: scale(1.05);
+    }
+
+    /* ── Main Content ── */
+    .main-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+
+    /* ── Hero Section ── */
+    .hero-section {
+      background: var(--gradient-hero);
+      border-radius: var(--radius-xl);
+      padding: 64px 48px;
+      margin-bottom: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.3) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(124, 58, 237, 0.2) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: #34d399;
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+    }
+
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-stat-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .hero-stat-label {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.5);
+      font-weight: 500;
+    }
+
+    /* ── Section Header ── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .section-filter {
+      display: flex;
+      gap: 6px;
+    }
+
+    .filter-btn {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* ── Article Grid ── */
+    .article-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .article-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .article-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-accent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .article-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-2px);
+    }
+
+    .article-card:hover::before {
+      opacity: 1;
+    }
+
+    .article-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .article-category {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .category-finance { color: var(--category-finance); background: var(--category-finance-bg); }
+    .category-investing { color: var(--category-investing); background: var(--category-investing-bg); }
+    .category-economy { color: var(--category-economy); background: var(--category-economy-bg); }
+    .category-crypto { color: var(--category-crypto); background: var(--category-crypto-bg); }
+    .category-default { color: var(--category-default); background: var(--category-default-bg); }
+
+    .article-video-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--text-tertiary);
+      font-weight: 500;
+    }
+
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-excerpt {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 18px;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-tertiary);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ── Featured Article ── */
+    .featured-card {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      padding: 32px;
+    }
+
+    .featured-card .article-title {
+      font-size: 26px;
+      -webkit-line-clamp: 4;
+    }
+
+    .featured-card .article-excerpt {
+      -webkit-line-clamp: 4;
+    }
+
+    .featured-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    /* ── Pagination ── */
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap; /* safety net: wrap instead of overflowing (2026-12-12) */
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .page-ellipsis {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 40px;
+      color: var(--text-tertiary);
+      font-size: 14px;
+      letter-spacing: 2px;
+      user-select: none;
+    }
+
+    .page-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      height: 40px;
+      padding: 0 14px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .page-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .page-link.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .page-link.nav-link-btn {
+      font-weight: 600;
+    }
+
+    /* ── Article Detail ── */
+    .article-detail {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 0;
+      margin-bottom: 24px;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    .article-actions { display: flex; justify-content: flex-end; margin: 4px 0 10px; }
+    .copy-article-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .copy-article-btn:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-light); }
+    .copy-article-btn.copied { color: #16a34a; border-color: #16a34a; background: #f0fdf4; }
+    .copy-article-btn.failed { color: #dc2626; border-color: #dc2626; background: #fef2f2; }
+
+    .article-header {
+      margin-bottom: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-header .article-category {
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .article-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+    }
+
+    .article-header-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--text-tertiary);
+    }
+
+    .meta-separator {
+      width: 4px;
+      height: 4px;
+      background: var(--text-tertiary);
+      border-radius: 50%;
+    }
+
+    /* ── Video Link Card ── */
+    .video-link-card {
+      background: var(--accent-light);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: all 0.2s ease;
+    }
+
+    .video-link-card:hover {
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    .video-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .video-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: #fff;
+    }
+
+    .video-info { flex: 1; }
+
+    .video-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .video-link:hover { text-decoration: underline; }
+
+    .video-meta {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* ── Content / Markdown ── */
+    .article-content {
+      font-size: 17px;
+      line-height: 1.8;
+      color: var(--text-primary);
+    }
+
+    .article-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      margin: 48px 0 20px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .article-content h3 {
+      font-size: 22px;
+      font-weight: 600;
+      margin: 36px 0 16px;
+      color: var(--text-primary);
+    }
+
+    .article-content p { margin-bottom: 20px; }
+
+    .article-content a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .article-content a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .article-content strong { font-weight: 600; }
+
+    .article-content ul, .article-content ol {
+      margin-bottom: 20px;
+      padding-left: 24px;
+    }
+
+    .article-content li { margin-bottom: 8px; }
+
+    .article-content blockquote {
+      border-left: 4px solid var(--accent);
+      padding: 16px 24px;
+      margin: 24px 0;
+      background: var(--bg-tertiary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .article-content code {
+      background: var(--code-bg);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+    }
+
+    .article-content pre {
+      background: var(--code-bg);
+      padding: 20px;
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+
+    .article-content pre code {
+      background: none;
+      padding: 0;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      border-radius: var(--radius-md);
+      margin: 24px 0;
+    }
+
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid var(--border);
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    .article-content th {
+      background: var(--bg-tertiary);
+      font-weight: 600;
+    }
+
+    .article-content hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: var(--footer-bg);
+      padding: 48px 24px;
+      margin-top: 80px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .footer-copy {
+      font-size: 14px;
+      color: var(--footer-text);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-links a {
+      color: var(--footer-text);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover { color: #fff; }
+
+    /* ── Animations ── */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-in {
+      animation: fadeInUp 0.5s ease forwards;
+    }
+
+    .article-card { animation: fadeInUp 0.5s ease forwards; }
+    .article-card:nth-child(1) { animation-delay: 0.05s; }
+    .article-card:nth-child(2) { animation-delay: 0.1s; }
+    .article-card:nth-child(3) { animation-delay: 0.15s; }
+    .article-card:nth-child(4) { animation-delay: 0.2s; }
+    .article-card:nth-child(5) { animation-delay: 0.25s; }
+    .article-card:nth-child(6) { animation-delay: 0.3s; }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .header-inner { padding: 0 16px; height: 56px; }
+      .logo-text { font-size: 17px; }
+      .nav-link { padding: 6px 10px; font-size: 13px; }
+      .main-content { padding: 20px 16px 48px; }
+      .hero-section { padding: 40px 24px; border-radius: var(--radius-lg); }
+      .hero-title { font-size: 32px; }
+      .hero-subtitle { font-size: 16px; }
+      .hero-stats { gap: 24px; }
+      .hero-stat-value { font-size: 24px; }
+      .article-grid { grid-template-columns: 1fr; gap: 16px; }
+      .featured-card { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+      .featured-card .article-title { font-size: 22px; }
+      .section-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .section-title { font-size: 24px; }
+      .article-header h1 { font-size: 28px; }
+      .article-content { font-size: 16px; }
+      .article-content h2 { font-size: 24px; }
+      .footer-inner { flex-direction: column; gap: 24px; text-align: center; }
+      .video-link-card { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats { flex-direction: column; gap: 16px; }
+      .section-filter { flex-wrap: wrap; }
+      .article-header-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .meta-separator { display: none; }
+      .pagination { gap: 6px; }
+      .page-link { min-width: 36px; height: 36px; padding: 0 10px; font-size: 13px; }
+      .page-ellipsis { height: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="/financial-thoughts/" class="logo">
+        <div class="logo-icon">F</div>
+        <span class="logo-text">Financial Thoughts</span>
+      </a>
+      <nav class="nav">
+        <a href="/financial-thoughts/" class="nav-link">Home</a>
+        <a href="/financial-thoughts/#articles" class="nav-link">Articles</a>
+        <a href="/financial-thoughts/feed.xml" class="nav-icon-btn" aria-label="Subscribe via RSS/Atom feed">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20C5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>
+        </a>
+        <a href="https://github.com/StevenChenSE/financial-thoughts" class="nav-icon-btn" target="_blank" rel="noopener" aria-label="View this site's source on GitHub">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        </a>
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <article class="article-detail">
+  <a href="/financial-thoughts/" class="back-link">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    Back to Articles
+  </a>
+
+  <div class="article-header">
+    
+    <span class="article-category category-finance">finance</span>
+    <h1>付鹏2026年度总结：五条穿越周期的投资教训</h1>
+    <div class="article-header-meta">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: -2px; margin-right: 4px;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        January 02, 2027
+      </span>
+      <span class="meta-separator"></span>
+      
+        <span>131 words</span>
+        <span class="meta-separator"></span>
+      
+      
+      
+        <span>付鹏的财经世界 / @weiyangyh (X clip, 12:17)</span>
+      
+    </div>
+  </div>
+
+  
+  
+  <div class="video-link-card">
+    <div class="video-icon">
+      <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+    </div>
+    <div class="video-info">
+      
+      <a href="https://x.com/i/status/2138943804858052613" target="_blank" class="video-link">
+      
+        Watch Source Video
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+      <div class="video-meta">
+        付鹏 2026年投资年度总结（付鹏的财经世界，视频号） · 
+        付鹏的财经世界 / @weiyangyh (X clip, 12:17)
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="article-actions">
+    <button type="button" id="copy-article-btn" class="copy-article-btn" aria-label="Copy article content to clipboard">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span class="copy-label">Copy article</span>
+    </button>
+  </div>
+
+  <div class="article-content">
+    <p><em>Provenance note: This article is based on a 12-minute annual-review video from Fu Peng’s WeChat Channels account ‘付鹏的财经世界’ (2026), reshared on X by <a href="https://x.com/weiyangyh/status/2138943804858052613">@weiyangyh</a>. The transcript is a SenseVoice speech-recognition transcript of the video audio; names and figures may be imperfect.</em></p>
+
+<hr />
+
+<blockquote>
+  <p>太阳底下没有新鲜事，而华尔街最贵的五个字是——”这次不一样”。</p>
+</blockquote>
+
+<h2 id="引言越待得久越敬畏历史">引言：越待得久，越敬畏历史</h2>
+
+<p>年底了，付鹏以一位”在金融圈摸爬滚打多年、经历过几轮大周期”的老法师身份，与年轻投资者分享今年市场中最值得总结的经验和教训。</p>
+
+<p>他的开场并不新鲜，却极其重要：在市场里待得越久，越会敬畏两句话——一句是”太阳底下没有新鲜事”，另一句是”华尔街最贵的那五个字”：这次不一样。真想在投资这条路上走得远，一定要多以历史为界。</p>
+
+<p>每一轮顺风局里，人总是很容易顺着直线往外推。在故事最性感、业绩最漂亮的时候，过来人在旁边提醒风险，狂热的脑袋往往根本听不进去，总觉得时代变了、技术变了、老一套过时了。付鹏认为，这种状态显然不对，但人性的规律又摆在这儿：前人踩过的坑，很多时候自己不亲身踩进去、痛过一次，很难真正长出肌肉记忆——某种程度上，这也是成长必然要付的代价。</p>
+
+<p>今年很多重资产科技赛道的起伏，以及他与很多00后年轻投资人的交流，让他感触很深：那些曾经熟悉的历史剧本，又一次上演了。如果把今年最值钱的几条经验和教训浓缩出来，就是以下五点。</p>
+
+<h2 id="一看公司别只盯订单和账面利润毛利率才是实时体温计">一、看公司别只盯订单和账面利润，毛利率才是实时体温计</h2>
+
+<p>早些年中国固定资产投资大干快上的时候，水泥、防水、工程机械哪家不是订单接到手软、营收翻倍涨？当时市场里很多人拿着订单增速按计算器算市值。结果周期一转才明白：<strong>订单和净利润其实是滞后指标，毛利率才是衡量行业竞争格局和产业链定价权的实时体温计。</strong></p>
+
+<p>到了周期中后期，很多大订单其实是靠降价让利、甚至放宽账期垫资换来的。利润表看着极其漂亮，实则全是收不回来的应收账款。</p>
+
+<p>前几年的光伏把这出戏又演了一遍：装机量年年创新高，最后七成多企业毛利率往下掉，十几家直接干成负毛利。汽车行业这几年同样如此，产销量和新能源渗透率一路狂飙，各种”大定破万”“月度交付创新高”的喜报满天飞，可掀开财报一看，残酷的价格战把整条产业链的毛利率压得喘不过气，不少车企越卖越亏，全靠规模硬扛。</p>
+
+<p><strong>放到今天的AI算力链上，毛利率要分两头看：</strong></p>
+
+<p>一头是<strong>中游做服务器的厂商</strong>，手握几百上千亿美元的在手订单，数字听着极度景气；可上游被芯片巨头垄断定价，下游被云厂商死死压价，夹在中间毛利率非常脆，动不动就因为”订单超预期但毛利率不及预期”被市场砸盘。</p>
+
+<p>另一头是<strong>最上游芯片厂</strong>，其毛利率什么时候见顶，同样是市场最核心的关注点。很多人觉得上游技术壁垒极高、毛利率站在历史高位就能一直高枕无忧，但产业运转有一条绕不开的铁律：<strong>整个产业链不可能永远让一个环节把所有利润都独占了。</strong></p>
+
+<p>上游”卖铲子”的毛利率顶到极致，本质上是在抽干下游”买铲子”的血。一旦到了这个顶峰，必然会触发反噬——下游算不过账，就会倒逼供应链降价、拼命推自研替代方案，甚至直接收缩采购预算。历史上不管是最上游的硅料还是锂矿，毛利率见顶、利益分配走到极致的那一刻，往往就是反噬开始的拐点。</p>
+
+<p>一句话总结：<strong>中游靠牺牲毛利率换来的订单，是内卷的信号；上游独占全产业链利润的毛利率顶峰，同样是周期反噬的警报。</strong></p>
+
+<h2 id="二分清什么是真正的永续成长什么是披着新外衣的重资产周期">二、分清什么是真正的永续成长，什么是披着新外衣的重资产周期</h2>
+
+<p>只要一个行业需要砸下巨额资本开支去建产能、扩产线，不管它讲的是互联网、城镇化、双碳、智能电动还是通用人工智能，骨子里就一定带有周期属性。绝对不要觉得”这次不一样”。</p>
+
+<p>当年固投狂飙的时候，大家真心相信城镇化永无止境，结果在水泥建材利润最肥、动态PE跌到个位数的时候冲进去抄底——这正是周期股最容易让人中招的<strong>PE陷阱</strong>：低PE对应的往往不是便宜，而是不可持续的盈利顶峰。</p>
+
+<p>付鹏举了一个非常典型的例子：<strong>海螺水泥2008年是它最清晰的命运分水岭。</strong></p>
+
+<p>2008年之前是典型的”小甜甜”定价，利润盘子还很小，但市场买的是城镇化永续扩张的梦，市盈率一路被拔高到53倍，那是彻头彻尾的想象力溢价。可2008年之后，市场彻底看穿了它的重资产周期底色：哪怕2016到2021年它把归母净利润硬生生干到350亿元以上、股价冲破60元大关，市盈率照样纹丝不动地趴在5到9倍的地板上。市场把它的盈利久期从”永续”砍成了”当期”。</p>
+
+<p>当”小甜甜”的时候，大家愿意把未来十年二十年的成长都折现到今天，给三五十倍PE也不觉得贵；可一旦变成”牛夫人”，市场默认你今天赚的暴利都是不可持续、随时会均值回归的周期财，只愿意为你眼前摸得着的几年现金流买单，估值中枢就这么被永久焊死在了地板上。哪怕它后来把同行全卷死，成了全行业成本最低、现金流最好、赚得最多的绝对龙头，也再也回不去当年”小甜甜”的倍数。</p>
+
+<p>2000年北美暗光纤也是如此：市场线性外推流量暴涨，砸了5000多亿美元，最后八九成沦为闲置的暗光纤，提前透支了十年的需求。</p>
+
+<p>回头看今天的AI算力，五大云厂商一年资本开支奔着6000多亿美元去了，大家习惯拿轻资产软件的逻辑去估值。但从折旧周期来看，<strong>AI硬件其实比传统基建更残酷</strong>：一条水泥窑、一块光伏板装上去还能稳稳用个一二十年，一张GPU芯片的经济寿命只有3到5年，新一代架构一出，算力的性价比瞬间被淘汰。今天砸下去的每一笔钱，过两年都会变成利润表里刚性的折旧包袱——这是任何宏大叙事都绕不开的财务物理定律。</p>
+
+<h2 id="三对自由现金流转负要有本能的警觉">三、对自由现金流转负要有本能的警觉</h2>
+
+<p>今年6月份，付鹏就专门讲过为什么二季度是全年一个非常重要的时间节点——其实就是站在老法师的角度提前给大家提个醒：在整个投资周期当中，”金主爸爸们”的自由现金流转负是一件极其重要的事情。</p>
+
+<p>在投资驱动的重资产行业研究里，最贵的一条教训就是<strong>轻信利润表</strong>。因为利润表可以通过会计确认、存货资本化来修饰，但现金流量表很难撒谎。</p>
+
+<p>很多时候，当全行业账面利润创新高、自由现金流却集体转负，狂热的脑袋总习惯替公司找理由，说这是为了抢份额、筑护城河的良性投入。其实这往往意味着行业陷入了<strong>扩产的囚徒困境</strong>：你不扩产立刻出局，扩产就得持续失血。</p>
+
+<p>当年建材、光伏，包括这两年疯狂卷产能和迭代的汽车行业，在最风光的时候，赚的钱全变成了新产线折旧、存货，或者靠拉长给上游供应商的账期来撑着现金流。</p>
+
+<p>再看今天的科技巨头：以前美股给他们高估值，核心是因为人家是轻资产、高回报的印钞机；现在庞大的算力投资正在快速吞噬自由现金流，整个行业从”内生造血”滑向”依赖外部融资”，资产属性正在悄悄从轻资产印钞机往重资产公用事业偏移。<strong>这种底层属性的变化，比一两个季度的业绩波动重要得多。</strong></p>
+
+<h2 id="四对产业里的金融手段一定要正反两面一起看">四、对产业里的金融手段，一定要正反两面一起看</h2>
+
+<p>在行业顺风期，市场总是很容易被各种眼花缭乱的金融创新迷惑：供应链金融、融资租赁、表外SPV、发债加杠杆，全被当成盘活资金、放大杠杆的高明财技。经历过几轮信用周期就会明白：<strong>金融工具从来不凭空创造真实价值，它本质上是把现金流跨期腾挪，顺便放大风险窗口。</strong></p>
+
+<p>顺风期它是加速器；逆风期债务是刚性的，它立刻就会变成绞肉机。</p>
+
+<p>2000年美国电信泡沫里的供应商融资——设备商自己借钱给客户买自家设备，泡沫一破，连环违约；中国固投建材周期里的商票爆雷；光伏行业3万多亿负债压顶下的信用出清；还有汽车产业链里越拉越长的供应链票据和应付账款，本质上全都是同一个剧本。</p>
+
+<p>放到今天的AI算力基建上，万亿级的科技发债、杠杆贷款，以及各种GPU资产抵押融资里，藏着一个非常需要警惕的结构：<strong>债务久期与资产折旧的错配</strong>。债务本息是刚性的，而作为抵押物的芯片却在3到5年内快速贬值。</p>
+
+<p>所以老派一点的交易员看股票，往往会顺手盯一眼信用市场，比如大厂的信用违约互换（CDS）利差——债市资金对风险最敏感，往往比股市更早发出警报。</p>
+
+<h2 id="五千万不要把三条曲线搞混淆">五、千万不要把三条曲线搞混淆</h2>
+
+<p>这也是很多技术、IT背景的年轻人今年交的最大一笔学费。哪三条曲线？<strong>技术曲线、产业曲线、资本曲线。</strong></p>
+
+<p>付鹏观察到，很多年轻人的画像就是：一边看着科技博主的技术前沿视频，一边就直接去投资股票。</p>
+
+<p><strong>在任何一项新技术刚落地的0到1上半场，三条曲线是同向共振的：</strong> 技术曲线出突破，产业曲线画蓝图，资本曲线给高估值，市场定价的是能力边际和远期的想象空间。在投资曲线上，这是风险投资——比如木头姐的ARKK，早期风险投资的曲线和技术曲线是一致的，大家关心的是”这东西还能干什么、能颠覆多大市场”。这个阶段企业宣布上调资本开支，市场会当成抢占高地的利好来给溢价，太早拿静态财务指标去卡，反而容易错过时代红利。</p>
+
+<p>看着科技博主买股票不仅赚钱，还往往跑赢谨慎的老手，这就给年轻人刻下了极强的路径依赖。<strong>可一旦进入后半场，三条曲线的时钟开始彻底错位，同一套动作就会变成致命陷阱。</strong></p>
+
+<p>年轻投资者掉进的坑，在于把科技博主的视角当成了投资研究。科技博主的激励机制决定了，他们每天的视频内容都是”今天炸裂了、明天炸裂了”“今天又是一个难忘的时刻，明天又是一个历史上的伟大标志”——只负责传递技术惊叹感，而不需要对资产负债表、折旧周期和估值水位负责。</p>
+
+<p>技术曲线一旦激发就会一直前行；但到了后半场，全行业砸下几千亿美元，巨额资本开支开始转化为实打实的折旧压力、吞噬自由现金流，产业曲线需要商业验证，资本曲线的定价逻辑会瞬间翻脸——资本开支从增长勋章变成成本包袱。</p>
+
+<p>这也就回到了付鹏今年二季度反复强调的那个问题：为什么自由现金流这件事如此重要？因为大家不再为技术有多酷买单，而是开始死磕商业闭环，算投入资本回报率（ROIC）到底能不能跑赢加权平均资本成本（WACC）。</p>
+
+<p>此时技术曲线、产业曲线与资本曲线就会背离：投资人不再为技术领先付费，只冷酷地追问一件事——<strong>你砸下去的钱，什么时候能以高于资本成本的ROIC转回来？</strong></p>
+
+<p>此时依旧只看着技术曲线做投资的年轻人，就会死在资本曲线向ROIC回归的清算期。这几乎是每一轮科技到投资周期上下半场切换中，最残酷也最反复上演的剧本。当年思科的技术没错位，互联网的浪潮更没错位，但市场一转身开始算现金流和ROI的硬仗，思科照样跌去八成，耗时20多年才缓过来。</p>
+
+<h2 id="结语在脑袋发烫的时候逼自己冷静五分钟">结语：在脑袋发烫的时候，逼自己冷静五分钟</h2>
+
+<p>付鹏最后还是想跟年轻朋友们说几句话：总觉得”这次不一样”，在投资里是非常危险的。</p>
+
+<p>聊了这么多，生产力总在不断跃迁，市场永远奖励在上半场敢于拥抱新事物的人。只是走过这么多轮周期后，特别想跟年轻朋友说一句：<strong>狂热的时候，最容易把历史当成废纸，把前人的提醒当成保守。</strong></p>
+
+<p>就像他6月份反复强调自由现金流转负这件事一样，在情绪最高涨的时候，这些听起来枯燥甚至逆耳的提醒，往往是最难被听进去的。当然他也清楚，有些坑不亲身跌进去一次，光靠听别人讲，很难真正刻进骨子里，交学费某种程度上确实是成长的必经之路。</p>
+
+<p>但如果多读点资本史，多把前人的教训往心里放一放，在脑袋发烫的时候能逼自己冷静五分钟——</p>
+
+<ul>
+  <li>听完宏大的需求故事，顺手查查<strong>供给和折旧</strong>；</li>
+  <li>看完亮眼的订单利润，翻翻<strong>毛利率、自由现金流和表外债务</strong>；</li>
+  <li>问自己一句：<strong>现在市场到底在考哪张卷子？</strong></li>
+</ul>
+
+<p>至少能让你在不得不交学费的时候，交的是”买教训的小钱”，而不是”被清出场外的本金”。</p>
+
+<h2 id="总结">总结</h2>
+
+<p>2026年马上就要过去了。付鹏借年底这个机会，把五条经验和教训分享给大家，既是对过去这一年市场的总结，也希望能帮正在路上打拼的年轻朋友少走一点本可以绕开的弯路：</p>
+
+<ol>
+  <li><strong>看公司别只盯订单和净利润</strong>，毛利率才是竞争格局与定价权的实时体温计；中游毛利率被压是内卷信号，上游毛利率见顶是反噬警报。</li>
+  <li><strong>分清永续成长与重资产周期</strong>，警惕低PE陷阱；GPU的3到5年经济寿命，让AI硬件的折旧比传统基建更残酷。</li>
+  <li><strong>对自由现金流转负保持本能警觉</strong>，利润表可以修饰，现金流量表很难撒谎；科技巨头的资产属性正在从轻资产印钞机向重资产公用事业偏移。</li>
+  <li><strong>金融工具要正反两面一起看</strong>，顺风期是加速器、逆风期是绞肉机；警惕债务久期与资产折旧的错配，并盯住信用市场发出的更早警报。</li>
+  <li><strong>别把技术曲线、产业曲线、资本曲线搞混</strong>，下半场三条曲线错位，资本开支从增长勋章变成成本包袱，一切最终要回到ROIC能否跑赢WACC。</li>
+</ol>
+
+<p>这些，都是他在金融市场里看过多轮周期起落、反复复盘沉淀下来的”笨办法”。</p>
+
+<hr />
+<p><em>Article generated using qwen4-35b-a3b-ud-q4_k_xl (asrock backend)</em></p>
+
+  </div>
+</article>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy-article-btn');
+    if (!btn) return;
+    var label = btn.querySelector('.copy-label');
+    var original = label.textContent;
+    function done(ok) {
+      label.textContent = ok ? 'Copied!' : 'Copy failed';
+      btn.classList.toggle('copied', ok);
+      btn.classList.toggle('failed', !ok);
+      setTimeout(function () {
+        label.textContent = original;
+        btn.classList.remove('copied', 'failed');
+      }, 1800);
+    }
+    function fallback(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    btn.addEventListener('click', function () {
+      var el = document.querySelector('.article-content');
+      var text = el ? el.innerText.trim() : '';
+      if (!text) { done(false); return; }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(text); });
+      } else {
+        fallback(text);
+      }
+    });
+  })();
+</script>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Financial Thoughts</span>
+        <span class="footer-copy">© 2026 Financial Thoughts. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="/financial-thoughts/">Home</a>
+        <a href="/financial-thoughts/#articles">Articles</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme management
+    function getTheme() {
+      return localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      const icon = document.getElementById('themeIcon');
+      if (icon) icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+      localStorage.setItem('theme', theme);
+    }
+
+    function toggleTheme() {
+      applyTheme(getTheme() === 'dark' ? 'light' : 'dark');
+    }
+
+    applyTheme(getTheme());
+
+    // Reading progress bar
+    window.addEventListener('scroll', () => {
+      const bar = document.getElementById('progressBar');
+      if (!bar) return;
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      bar.style.width = progress + '%';
+    });
+  </script>
+</body>
+</html>
